@@ -1,7 +1,7 @@
 {
   "version": "V12.2",
   "source": "https://wiki.idledex.com/",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "pokemon": [
     {
       "id": 1,
@@ -65320,6 +65320,114 @@
       "maps": []
     },
     {
+      "id": 718,
+      "name": "Zygarde 50",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 718,
+      "name": "Zygarde 50",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 718,
+      "name": "Zygarde 50",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 719,
+      "name": "Diancie",
+      "types": [
+        "Pedra",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
+      "id": 719,
+      "name": "Diancie",
+      "types": [
+        "Pedra",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
+      "id": 719,
+      "name": "Diancie",
+      "types": [
+        "Pedra",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
+      "id": 720,
+      "name": "Hoopa",
+      "types": [
+        "Psíquico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 720,
+      "name": "Hoopa",
+      "types": [
+        "Psíquico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 720,
+      "name": "Hoopa",
+      "types": [
+        "Psíquico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 721,
+      "name": "Volcanion",
+      "types": [
+        "Fogo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
+      "id": 721,
+      "name": "Volcanion",
+      "types": [
+        "Fogo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
+      "id": 721,
+      "name": "Volcanion",
+      "types": [
+        "Fogo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 728,
       "name": "Popplio",
       "types": [
@@ -68322,8 +68430,8 @@
     }
   },
   "crawl": {
-    "speciesPages": 2229,
-    "validSpecies": 2229,
+    "speciesPages": 2241,
+    "validSpecies": 2241,
     "errors": 0
   }
 }
