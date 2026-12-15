@@ -1,7 +1,7 @@
 {
   "version": "V12.2",
   "source": "https://wiki.idledex.com/",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "pokemon": [
     {
       "id": 1,
@@ -2236,6 +2236,13 @@
           "max": 46,
           "rarity": "Common",
           "chance": 5.31
+        },
+        {
+          "name": "Snow Park Â· East",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -2281,6 +2288,13 @@
           "max": 46,
           "rarity": "Comum",
           "chance": 5.31
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -2360,6 +2374,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 18 â Coral Bay",
           "min": 11,
           "max": 16,
@@ -2405,6 +2426,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· Centro",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
+        },
+        {
           "name": "Rota 18 â BaÃ­a dos Corais",
           "min": 11,
           "max": 16,
@@ -2433,6 +2461,13 @@
           "max": 16,
           "rarity": "Common",
           "chance": 5.88
+        },
+        {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
         },
         {
           "name": "Route 33 â Heart of the Woods",
@@ -2464,6 +2499,13 @@
           "max": 16,
           "rarity": "Comum",
           "chance": 5.88
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
         },
         {
           "name": "Rota 33 â CoraÃ§Ã£o da Mata",
@@ -2546,6 +2588,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 25 â Shallow Mire",
           "min": 18,
           "max": 24,
@@ -2626,6 +2675,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· Centro",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
+        },
+        {
           "name": "Rota 25 â Charco Raso",
           "min": 18,
           "max": 24,
@@ -2717,6 +2773,13 @@
           "max": 39,
           "rarity": "Common",
           "chance": 5.31
+        },
+        {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
         }
       ]
     },
@@ -2776,6 +2839,13 @@
           "max": 39,
           "rarity": "Comum",
           "chance": 5.31
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
         }
       ]
     },
@@ -3908,6 +3978,13 @@
           "chance": 16.8
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 30 â Choked Trail",
           "min": 25,
           "max": 31,
@@ -3960,6 +4037,13 @@
           "max": 16,
           "rarity": "Comum",
           "chance": 16.8
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 30 â Trilha Sufocada",
@@ -4057,6 +4141,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 35 â Toad Bog",
           "min": 32,
           "max": 39,
@@ -4123,6 +4214,13 @@
           "max": 9,
           "rarity": "Comum",
           "chance": 17.7
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 35 â Brejo dos Sapos",
@@ -4496,6 +4594,13 @@
           "max": 41,
           "rarity": "Common",
           "chance": 5.23
+        },
+        {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
         }
       ]
     },
@@ -4548,6 +4653,13 @@
           "max": 41,
           "rarity": "Comum",
           "chance": 5.23
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
         }
       ]
     },
@@ -6110,6 +6222,13 @@
           "chance": 9.39
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
+        },
+        {
           "name": "Route 38 â Stone Cave",
           "min": 38,
           "max": 46,
@@ -6160,6 +6279,13 @@
           "max": 30,
           "rarity": "Comum",
           "chance": 9.39
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         },
         {
           "name": "Rota 38 â Caverna de Pedra",
@@ -6254,6 +6380,13 @@
           "chance": 15.9
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
+        },
+        {
           "name": "Route 37 â Root Swamp",
           "min": 35,
           "max": 43,
@@ -6306,6 +6439,13 @@
           "max": 31,
           "rarity": "Comum",
           "chance": 15.9
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
         },
         {
           "name": "Rota 37 â PÃ¢ntano das RaÃ­zes",
@@ -6700,6 +6840,13 @@
           "chance": 14.7
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
+        },
+        {
           "name": "Route 38 â Stone Cave",
           "min": 38,
           "max": 46,
@@ -6752,6 +6899,13 @@
           "max": 16,
           "rarity": "Comum",
           "chance": 14.7
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
         },
         {
           "name": "Rota 38 â Caverna de Pedra",
@@ -8130,6 +8284,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 27 â Green Mudflat",
           "min": 21,
           "max": 27,
@@ -8203,6 +8364,13 @@
           "max": 7,
           "rarity": "Comum",
           "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 27 â LamaÃ§al Verde",
@@ -8383,6 +8551,13 @@
           "chance": 8.0
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
+        },
+        {
           "name": "Route 28 â Deep Lagoon",
           "min": 22,
           "max": 28,
@@ -8433,6 +8608,13 @@
           "max": 23,
           "rarity": "Incomum",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         },
         {
           "name": "Rota 28 â Lagoa Funda",
@@ -8639,6 +8821,13 @@
           "max": 11,
           "rarity": "Uncommon",
           "chance": 7.62
+        },
+        {
+          "name": "Snow Park Â· East",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.5
         }
       ]
     },
@@ -8698,6 +8887,13 @@
           "max": 11,
           "rarity": "Incomum",
           "chance": 7.62
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.5
         }
       ]
     },
@@ -9063,6 +9259,13 @@
           "chance": 8.0
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 2.67
+        },
+        {
           "name": "Route 39 â Dug Tunnel",
           "min": 40,
           "max": 48,
@@ -9110,6 +9313,13 @@
           "chance": 8.0
         },
         {
+          "name": "Snow Park Â· Centro",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 2.67
+        },
+        {
           "name": "Rota 39 â TÃºnel Escavado",
           "min": 40,
           "max": 48,
@@ -9169,6 +9379,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· Center",
+          "min": 25,
+          "max": 30,
+          "rarity": "Epic",
+          "chance": 1.0
+        },
+        {
           "name": "Route 40 â Tree Shade",
           "min": 42,
           "max": 50,
@@ -9192,6 +9409,13 @@
         "Normal"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 25,
+          "max": 30,
+          "rarity": "Ãpico",
+          "chance": 1.0
+        },
         {
           "name": "Rota 40 â Sombra das Ãrvores",
           "min": 42,
@@ -10183,6 +10407,13 @@
           "max": 9,
           "rarity": "Uncommon",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· Center",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.5
         }
       ]
     },
@@ -10223,6 +10454,13 @@
           "max": 9,
           "rarity": "Incomum",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.5
         }
       ]
     },
@@ -10413,6 +10651,13 @@
           "chance": 8.0
         },
         {
+          "name": "Snow Park Â· Center",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.5
+        },
+        {
           "name": "Route 13 â High Canopy",
           "min": 3,
           "max": 8,
@@ -10470,6 +10715,13 @@
           "max": 7,
           "rarity": "Incomum",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· Centro",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.5
         },
         {
           "name": "Rota 13 â Copa Alta",
@@ -11804,6 +12056,13 @@
           "chance": 1.0
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 25,
+          "max": 30,
+          "rarity": "Epic",
+          "chance": 1.0
+        },
+        {
           "name": "Route 29 â Rapids Lake",
           "min": 24,
           "max": 30,
@@ -11915,6 +12174,13 @@
           "name": "Rota 192 â Trilha de Santalune",
           "min": 8,
           "max": 12,
+          "rarity": "Ãpico",
+          "chance": 1.0
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 25,
+          "max": 30,
           "rarity": "Ãpico",
           "chance": 1.0
         },
@@ -15143,6 +15409,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· East",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 56 â Winter Grove",
           "min": 14,
           "max": 19,
@@ -15201,6 +15474,13 @@
         "Elétrico"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
+        },
         {
           "name": "Rota 56 â Bosque de Inverno",
           "min": 14,
@@ -15533,6 +15813,13 @@
           "max": 24,
           "rarity": "Common",
           "chance": 7.48
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -15559,6 +15846,13 @@
           "max": 24,
           "rarity": "Comum",
           "chance": 7.48
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -15778,6 +16072,13 @@
           "chance": 17.7
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 55 â Frozen Trail",
           "min": 13,
           "max": 18,
@@ -15935,6 +16236,13 @@
           "max": 9,
           "rarity": "Comum",
           "chance": 17.7
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 55 â Trilha Gelada",
@@ -16354,6 +16662,13 @@
           "chance": 18.5
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 72 â Glacial Rift",
           "min": 39,
           "max": 46,
@@ -16397,6 +16712,13 @@
           "max": 65,
           "rarity": "Comum",
           "chance": 18.5
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 72 â Fenda Glacial",
@@ -16811,6 +17133,13 @@
           "chance": 5.93
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
+        },
+        {
           "name": "Route 47 â Thorn Thicket",
           "min": 3,
           "max": 8,
@@ -16886,6 +17215,13 @@
           "chance": 5.93
         },
         {
+          "name": "Snow Park Â· Leste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
+        },
+        {
           "name": "Rota 47 â Mata dos Espinhos",
           "min": 3,
           "max": 8,
@@ -16929,6 +17265,13 @@
           "max": 60,
           "rarity": "Common",
           "chance": 4.54
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -16969,6 +17312,13 @@
           "max": 60,
           "rarity": "Comum",
           "chance": 4.54
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -18373,6 +18723,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· East",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 48 â Deep Jungle",
           "min": 7,
           "max": 11,
@@ -18424,6 +18781,13 @@
         "Fada"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
+        },
         {
           "name": "Rota 48 â Selva Profunda",
           "min": 7,
@@ -18863,6 +19227,13 @@
           "chance": 6.4
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.5
+        },
+        {
           "name": "Route 47 â Thorn Thicket",
           "min": 3,
           "max": 8,
@@ -18901,6 +19272,13 @@
           "max": 13,
           "rarity": "Incomum",
           "chance": 6.4
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.5
         },
         {
           "name": "Rota 47 â Mata dos Espinhos",
@@ -19102,6 +19480,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· East",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 16.0
+        },
+        {
           "name": "Route 56 â Winter Grove",
           "min": 14,
           "max": 19,
@@ -19152,6 +19537,13 @@
           "max": 17,
           "rarity": "Comum",
           "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Leste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 16.0
         },
         {
           "name": "Rota 56 â Bosque de Inverno",
@@ -22874,6 +23266,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· North",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 99 â Crystal Lake",
           "min": 26,
           "max": 32,
@@ -22901,6 +23300,13 @@
           "name": "Rota 90 â Trilha das RaÃ­zes",
           "min": 13,
           "max": 18,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 15,
+          "max": 20,
           "rarity": "Comum",
           "chance": 20.0
         },
@@ -27528,6 +27934,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· North",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 99 â Crystal Lake",
           "min": 26,
           "max": 32,
@@ -27555,6 +27968,13 @@
           "name": "Rota 92 â Campos de Cinza",
           "min": 16,
           "max": 21,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 15,
+          "max": 20,
           "rarity": "Comum",
           "chance": 20.0
         },
@@ -28212,6 +28632,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· North",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 91 â Volcano Foothills",
           "min": 14,
           "max": 19,
@@ -28255,6 +28682,13 @@
           "name": "Rota 92 â Campos de Cinza",
           "min": 16,
           "max": 21,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 15,
+          "max": 20,
           "rarity": "Comum",
           "chance": 20.0
         },
@@ -29059,6 +29493,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· North",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 89 â Ruined Temple",
           "min": 12,
           "max": 16,
@@ -29184,6 +29625,13 @@
           "name": "Rota 90 â Trilha das RaÃ­zes",
           "min": 13,
           "max": 18,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 15,
+          "max": 20,
           "rarity": "Comum",
           "chance": 20.0
         },
@@ -29604,6 +30052,13 @@
           "max": 32,
           "rarity": "Uncommon",
           "chance": 4.32
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
         }
       ]
     },
@@ -29628,6 +30083,13 @@
           "max": 32,
           "rarity": "Incomum",
           "chance": 4.32
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         }
       ]
     },
@@ -29658,6 +30120,13 @@
           "max": 55,
           "rarity": "Uncommon",
           "chance": 6.15
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
         }
       ]
     },
@@ -29696,6 +30165,13 @@
           "max": 55,
           "rarity": "Incomum",
           "chance": 6.15
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         }
       ]
     },
@@ -31428,6 +31904,13 @@
           "max": 18,
           "rarity": "Uncommon",
           "chance": 6.4
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
         }
       ]
     },
@@ -31454,6 +31937,13 @@
           "max": 18,
           "rarity": "Incomum",
           "chance": 6.4
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         }
       ]
     },
@@ -39632,6 +40122,13 @@
           "chance": 1.0
         },
         {
+          "name": "Snow Park Â· North",
+          "min": 25,
+          "max": 30,
+          "rarity": "Epic",
+          "chance": 1.0
+        },
+        {
           "name": "Route 128 â High Mesa",
           "min": 21,
           "max": 26,
@@ -39731,6 +40228,13 @@
           "name": "Rota 125 â Serra do Alvorecer",
           "min": 16,
           "max": 21,
+          "rarity": "Ãpico",
+          "chance": 1.0
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 25,
+          "max": 30,
           "rarity": "Ãpico",
           "chance": 1.0
         },
@@ -40252,6 +40756,13 @@
           "max": 88,
           "rarity": "Common",
           "chance": 4.74
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -40367,6 +40878,13 @@
           "max": 88,
           "rarity": "Comum",
           "chance": 4.74
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -40550,6 +41068,13 @@
           "max": 72,
           "rarity": "Common",
           "chance": 4.85
+        },
+        {
+          "name": "Snow Park Â· North",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -40646,6 +41171,13 @@
           "max": 72,
           "rarity": "Comum",
           "chance": 4.85
+        },
+        {
+          "name": "Snow Park Â· Norte",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -45088,6 +45620,13 @@
           "chance": 20.0
         },
         {
+          "name": "Snow Park Â· West",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 152 â Lighthouse Cove",
           "min": 10,
           "max": 14,
@@ -45201,6 +45740,13 @@
           "name": "Rota 153 â Fazenda Ã  Beira-Mar",
           "min": 10,
           "max": 14,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 15,
+          "max": 20,
           "rarity": "Comum",
           "chance": 20.0
         },
@@ -45468,6 +46014,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· West",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 155 â Fern Path",
           "min": 12,
           "max": 16,
@@ -45547,6 +46100,13 @@
         "Elétrico"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
         {
           "name": "Rota 155 â Vereda das Samambaias",
           "min": 12,
@@ -47297,6 +47857,13 @@
           "max": 59,
           "rarity": "Uncommon",
           "chance": 5.61
+        },
+        {
+          "name": "Snow Park Â· West",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
         }
       ]
     },
@@ -47342,6 +47909,13 @@
           "max": 59,
           "rarity": "Incomum",
           "chance": 5.61
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         }
       ]
     },
@@ -47358,6 +47932,13 @@
           "max": 20,
           "rarity": "Uncommon",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· West",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
         }
       ]
     },
@@ -47382,6 +47963,13 @@
           "max": 20,
           "rarity": "Incomum",
           "chance": 8.0
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         }
       ]
     },
@@ -48474,6 +49062,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· West",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 165 â Dune Beach",
           "min": 26,
           "max": 31,
@@ -48569,6 +49164,13 @@
         "Sombrio"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
         {
           "name": "Rota 165 â Praia das Dunas",
           "min": 26,
@@ -48985,6 +49587,13 @@
           "max": 46,
           "rarity": "Common",
           "chance": 6.34
+        },
+        {
+          "name": "Snow Park Â· West",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -49037,6 +49646,13 @@
           "max": 46,
           "rarity": "Comum",
           "chance": 6.34
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -49170,6 +49786,13 @@
           "max": 94,
           "rarity": "Uncommon",
           "chance": 6.53
+        },
+        {
+          "name": "Snow Park Â· West",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
         }
       ]
     },
@@ -49229,6 +49852,13 @@
           "max": 94,
           "rarity": "Incomum",
           "chance": 6.53
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         }
       ]
     },
@@ -49544,6 +50174,13 @@
           "chance": 15.6
         },
         {
+          "name": "Snow Park Â· West",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
+        },
+        {
           "name": "Route 176 â Crystal Trail",
           "min": 50,
           "max": 56,
@@ -49575,6 +50212,13 @@
           "max": 20,
           "rarity": "Comum",
           "chance": 15.6
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
         },
         {
           "name": "Rota 176 â Trilha de Cristal",
@@ -50595,6 +51239,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· West",
+          "min": 15,
+          "max": 20,
+          "rarity": "Common",
+          "chance": 20.0
+        },
+        {
           "name": "Route 164 â Jungle Slope",
           "min": 24,
           "max": 29,
@@ -50674,6 +51325,13 @@
         "Normal"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 15,
+          "max": 20,
+          "rarity": "Comum",
+          "chance": 20.0
+        },
         {
           "name": "Rota 164 â Encosta da Selva",
           "min": 24,
@@ -51824,6 +52482,13 @@
       ],
       "maps": [
         {
+          "name": "Snow Park Â· West",
+          "min": 18,
+          "max": 23,
+          "rarity": "Uncommon",
+          "chance": 4.0
+        },
+        {
           "name": "Route 159 â Cherry Grove",
           "min": 18,
           "max": 22,
@@ -51891,6 +52556,13 @@
         "Voador"
       ],
       "maps": [
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 18,
+          "max": 23,
+          "rarity": "Incomum",
+          "chance": 4.0
+        },
         {
           "name": "Rota 159 â Bosque das Cerejeiras",
           "min": 18,
@@ -54168,6 +54840,13 @@
           "chance": 1.4
         },
         {
+          "name": "Snow Park Â· West",
+          "min": 25,
+          "max": 30,
+          "rarity": "Epic",
+          "chance": 1.0
+        },
+        {
           "name": "Route 181 â Magnetic Cave",
           "min": 64,
           "max": 71,
@@ -54211,6 +54890,13 @@
           "max": 59,
           "rarity": "Incomum",
           "chance": 1.4
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 25,
+          "max": 30,
+          "rarity": "Ãpico",
+          "chance": 1.0
         },
         {
           "name": "Rota 181 â Caverna MagnÃ©tica",
@@ -55683,6 +56369,13 @@
           "chance": 2.0
         },
         {
+          "name": "Snow Park Â· West",
+          "min": 22,
+          "max": 27,
+          "rarity": "Rare",
+          "chance": 1.0
+        },
+        {
           "name": "Route 152 â Lighthouse Cove",
           "min": 3,
           "max": 8,
@@ -55777,6 +56470,13 @@
           "max": 100,
           "rarity": "Incomum",
           "chance": 2.0
+        },
+        {
+          "name": "Snow Park Â· Oeste",
+          "min": 22,
+          "max": 27,
+          "rarity": "Raro",
+          "chance": 1.0
         },
         {
           "name": "Rota 152 â Enseada do Farol",
@@ -67014,6 +67714,16 @@
       "maxLevel": 20
     },
     {
+      "name": "Snow Park Â· East",
+      "minLevel": 15,
+      "maxLevel": 20
+    },
+    {
+      "name": "Snow Park Â· Leste",
+      "minLevel": 15,
+      "maxLevel": 20
+    },
+    {
       "name": "Esgoto de Lugano",
       "minLevel": 16,
       "maxLevel": 24
@@ -67090,6 +67800,16 @@
     },
     {
       "name": "Route 59 â Shadow Woods",
+      "minLevel": 18,
+      "maxLevel": 23
+    },
+    {
+      "name": "Snow Park Â· Norte",
+      "minLevel": 18,
+      "maxLevel": 23
+    },
+    {
+      "name": "Snow Park Â· North",
       "minLevel": 18,
       "maxLevel": 23
     },
@@ -67300,6 +68020,26 @@
     },
     {
       "name": "Route 96 â Silent Tundra",
+      "minLevel": 22,
+      "maxLevel": 27
+    },
+    {
+      "name": "Snow Park Â· Center",
+      "minLevel": 22,
+      "maxLevel": 27
+    },
+    {
+      "name": "Snow Park Â· Centro",
+      "minLevel": 22,
+      "maxLevel": 27
+    },
+    {
+      "name": "Snow Park Â· Oeste",
+      "minLevel": 22,
+      "maxLevel": 27
+    },
+    {
+      "name": "Snow Park Â· West",
       "minLevel": 22,
       "maxLevel": 27
     },
