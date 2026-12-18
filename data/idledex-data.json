@@ -1,7 +1,7 @@
 {
   "version": "V12.2",
   "source": "https://wiki.idledex.com/",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "pokemon": [
     {
       "id": 1,
@@ -173,6 +173,15 @@
       ]
     },
     {
+      "id": 1,
+      "name": "å¦èç§å­",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 2,
       "name": "Ivysaur",
       "types": [
@@ -314,6 +323,15 @@
       ]
     },
     {
+      "id": 2,
+      "name": "å¦èè",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 3,
       "name": "Venusaur",
       "types": [
@@ -413,6 +431,15 @@
       ]
     },
     {
+      "id": 3,
+      "name": "å¦èè±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 4,
       "name": "Charmander",
       "types": [
@@ -481,6 +508,15 @@
       ]
     },
     {
+      "id": 4,
+      "name": "å°ç«é¾",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 5,
       "name": "Charmeleon",
       "types": [
@@ -535,6 +571,15 @@
       ]
     },
     {
+      "id": 5,
+      "name": "ç«æé¾",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 6,
       "name": "Charizard",
       "types": [
@@ -576,6 +621,15 @@
           "chance": 0.4
         }
       ]
+    },
+    {
+      "id": 6,
+      "name": "å·ç«é¾",
+      "types": [
+        "Fogo",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 7,
@@ -688,6 +742,15 @@
       ]
     },
     {
+      "id": 7,
+      "name": "æ°å°¼é¾",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 8,
       "name": "Wartortle",
       "types": [
@@ -770,6 +833,15 @@
       ]
     },
     {
+      "id": 8,
+      "name": "å¡åªé¾",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 9,
       "name": "Blastoise",
       "types": [
@@ -822,6 +894,15 @@
           "chance": 1.67
         }
       ]
+    },
+    {
+      "id": 9,
+      "name": "æ°´ç®­é¾",
+      "types": [
+        "Água",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 10,
@@ -962,6 +1043,15 @@
       ]
     },
     {
+      "id": 10,
+      "name": "ç»¿æ¯è«",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 11,
       "name": "Metapod",
       "types": [
@@ -1044,6 +1134,15 @@
       ]
     },
     {
+      "id": 11,
+      "name": "éç²è¹",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 12,
       "name": "Butterfree",
       "types": [
@@ -1099,6 +1198,15 @@
           "chance": 14.7
         }
       ]
+    },
+    {
+      "id": 12,
+      "name": "å·´å¤§è¶",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 13,
@@ -1228,6 +1336,15 @@
       ]
     },
     {
+      "id": 13,
+      "name": "ç¬è§è«",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 14,
       "name": "Kakuna",
       "types": [
@@ -1313,6 +1430,15 @@
       ]
     },
     {
+      "id": 14,
+      "name": "éå£³è¹",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 15,
       "name": "Beedrill",
       "types": [
@@ -1396,6 +1522,15 @@
           "chance": 10.1
         }
       ]
+    },
+    {
+      "id": 15,
+      "name": "å¤§éè",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 16,
@@ -1525,6 +1660,15 @@
       ]
     },
     {
+      "id": 16,
+      "name": "æ³¢æ³¢",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 17,
       "name": "Pidgeotto",
       "types": [
@@ -1582,6 +1726,15 @@
       ]
     },
     {
+      "id": 17,
+      "name": "æ¯æ¯é¸",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 18,
       "name": "Pidgeot",
       "types": [
@@ -1623,6 +1776,15 @@
           "chance": 3.96
         }
       ]
+    },
+    {
+      "id": 18,
+      "name": "å¤§æ¯é¸",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 19,
@@ -1707,6 +1869,15 @@
       ]
     },
     {
+      "id": 19,
+      "name": "å°æè¾¾",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 20,
       "name": "Raticate",
       "types": [
@@ -1745,6 +1916,15 @@
           "chance": 3.76
         }
       ]
+    },
+    {
+      "id": 20,
+      "name": "æè¾¾",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 21,
@@ -1860,6 +2040,15 @@
       ]
     },
     {
+      "id": 21,
+      "name": "çé",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 22,
       "name": "Fearow",
       "types": [
@@ -1915,6 +2104,15 @@
           "chance": 5.67
         }
       ]
+    },
+    {
+      "id": 22,
+      "name": "å¤§å´é",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 23,
@@ -2055,6 +2253,15 @@
       ]
     },
     {
+      "id": 23,
+      "name": "é¿æè",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 24,
       "name": "Arbok",
       "types": [
@@ -2123,6 +2330,15 @@
       ]
     },
     {
+      "id": 24,
+      "name": "é¿ææª",
+      "types": [
+        "Veneno",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 25,
       "name": "Pikachu",
       "types": [
@@ -2163,6 +2379,15 @@
       ]
     },
     {
+      "id": 25,
+      "name": "ç®å¡ä¸",
+      "types": [
+        "Elétrico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 26,
       "name": "Raichu",
       "types": [
@@ -2201,6 +2426,15 @@
           "chance": 1.58
         }
       ]
+    },
+    {
+      "id": 26,
+      "name": "é·ä¸",
+      "types": [
+        "Elétrico",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 27,
@@ -2299,6 +2533,15 @@
       ]
     },
     {
+      "id": 27,
+      "name": "ç©¿å±±é¼",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 28,
       "name": "Sandslash",
       "types": [
@@ -2351,6 +2594,15 @@
           "chance": 10.2
         }
       ]
+    },
+    {
+      "id": 28,
+      "name": "ç©¿å±±ç",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 29,
@@ -2449,6 +2701,15 @@
       ]
     },
     {
+      "id": 29,
+      "name": "å°¼å¤å°",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 30,
       "name": "Nidorina",
       "types": [
@@ -2517,6 +2778,15 @@
       ]
     },
     {
+      "id": 30,
+      "name": "å°¼å¤å¨",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 31,
       "name": "Nidoqueen",
       "types": [
@@ -2558,6 +2828,15 @@
           "chance": 4.91
         }
       ]
+    },
+    {
+      "id": 31,
+      "name": "å°¼å¤å",
+      "types": [
+        "Veneno",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 32,
@@ -2726,6 +3005,15 @@
       ]
     },
     {
+      "id": 32,
+      "name": "å°¼å¤æ",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 33,
       "name": "Nidorino",
       "types": [
@@ -2850,6 +3138,15 @@
       ]
     },
     {
+      "id": 33,
+      "name": "å°¼å¤åè¯º",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 34,
       "name": "Nidoking",
       "types": [
@@ -2949,6 +3246,15 @@
       ]
     },
     {
+      "id": 34,
+      "name": "å°¼å¤ç",
+      "types": [
+        "Veneno",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 35,
       "name": "Clefairy",
       "types": [
@@ -3045,6 +3351,15 @@
       ]
     },
     {
+      "id": 35,
+      "name": "ç®ç®",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 36,
       "name": "Clefable",
       "types": [
@@ -3139,6 +3454,15 @@
           "chance": 5.52
         }
       ]
+    },
+    {
+      "id": 36,
+      "name": "ç®å¯è¥¿",
+      "types": [
+        "Fada",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 37,
@@ -3223,6 +3547,15 @@
       ]
     },
     {
+      "id": 37,
+      "name": "å­å°¾",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 38,
       "name": "Ninetales",
       "types": [
@@ -3261,6 +3594,15 @@
           "chance": 1.33
         }
       ]
+    },
+    {
+      "id": 38,
+      "name": "ä¹å°¾",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 39,
@@ -3418,6 +3760,15 @@
       ]
     },
     {
+      "id": 39,
+      "name": "èä¸",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 40,
       "name": "Wigglytuff",
       "types": [
@@ -3559,6 +3910,15 @@
       ]
     },
     {
+      "id": 40,
+      "name": "èå¯ä¸",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 41,
       "name": "Zubat",
       "types": [
@@ -3616,6 +3976,15 @@
       ]
     },
     {
+      "id": 41,
+      "name": "è¶é³è",
+      "types": [
+        "Veneno",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 42,
       "name": "Golbat",
       "types": [
@@ -3657,6 +4026,15 @@
           "chance": 4.42
         }
       ]
+    },
+    {
+      "id": 42,
+      "name": "å¤§å´è",
+      "types": [
+        "Veneno",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 43,
@@ -3814,6 +4192,15 @@
       ]
     },
     {
+      "id": 43,
+      "name": "èµ°è·¯è",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 44,
       "name": "Gloom",
       "types": [
@@ -3913,6 +4300,15 @@
       ]
     },
     {
+      "id": 44,
+      "name": "è­è­è±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 45,
       "name": "Vileplume",
       "types": [
@@ -3954,6 +4350,15 @@
           "chance": 11.6
         }
       ]
+    },
+    {
+      "id": 45,
+      "name": "é¸çè±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 46,
@@ -4069,6 +4474,15 @@
       ]
     },
     {
+      "id": 46,
+      "name": "æ´¾ææ¯",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 47,
       "name": "Parasect",
       "types": [
@@ -4110,6 +4524,15 @@
           "chance": 4.62
         }
       ]
+    },
+    {
+      "id": 47,
+      "name": "æ´¾ææ¯ç¹",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 48,
@@ -4253,6 +4676,15 @@
       ]
     },
     {
+      "id": 48,
+      "name": "æ¯ç",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 49,
       "name": "Venomoth",
       "types": [
@@ -4294,6 +4726,15 @@
           "chance": 4.08
         }
       ]
+    },
+    {
+      "id": 49,
+      "name": "æ©é²è¾",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 50,
@@ -4406,6 +4847,15 @@
       ]
     },
     {
+      "id": 50,
+      "name": "å°é¼",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 51,
       "name": "Dugtrio",
       "types": [
@@ -4446,6 +4896,15 @@
       ]
     },
     {
+      "id": 51,
+      "name": "ä¸å°é¼",
+      "types": [
+        "Terra",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 52,
       "name": "Meowth",
       "types": [
@@ -4500,6 +4959,15 @@
       ]
     },
     {
+      "id": 52,
+      "name": "åµåµ",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 53,
       "name": "Persian",
       "types": [
@@ -4552,6 +5020,15 @@
           "chance": 5.67
         }
       ]
+    },
+    {
+      "id": 53,
+      "name": "ç«èå¤§",
+      "types": [
+        "Normal",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 54,
@@ -4664,6 +5141,15 @@
       ]
     },
     {
+      "id": 54,
+      "name": "å¯è¾¾é¸­",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 55,
       "name": "Golduck",
       "types": [
@@ -4716,6 +5202,15 @@
           "chance": 10.1
         }
       ]
+    },
+    {
+      "id": 55,
+      "name": "å¥è¾¾é¸­",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 56,
@@ -4814,6 +5309,15 @@
       ]
     },
     {
+      "id": 56,
+      "name": "ç´æª",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 57,
       "name": "Primeape",
       "types": [
@@ -4896,6 +5400,15 @@
       ]
     },
     {
+      "id": 57,
+      "name": "ç«æ´ç´",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 58,
       "name": "Growlithe",
       "types": [
@@ -4950,6 +5463,15 @@
       ]
     },
     {
+      "id": 58,
+      "name": "å¡èç",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 59,
       "name": "Arcanine",
       "types": [
@@ -5002,6 +5524,15 @@
           "chance": 3.33
         }
       ]
+    },
+    {
+      "id": 59,
+      "name": "é£éç",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 60,
@@ -5128,6 +5659,15 @@
       ]
     },
     {
+      "id": 60,
+      "name": "èé¦èèª",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 61,
       "name": "Poliwhirl",
       "types": [
@@ -5182,6 +5722,15 @@
       ]
     },
     {
+      "id": 61,
+      "name": "èé¦å",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 62,
       "name": "Poliwrath",
       "types": [
@@ -5223,6 +5772,15 @@
           "chance": 4.02
         }
       ]
+    },
+    {
+      "id": 62,
+      "name": "èé¦æ³³å£«",
+      "types": [
+        "Água",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 63,
@@ -5293,6 +5851,15 @@
       ]
     },
     {
+      "id": 63,
+      "name": "å¯è¥¿",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 64,
       "name": "Kadabra",
       "types": [
@@ -5333,6 +5900,15 @@
       ]
     },
     {
+      "id": 64,
+      "name": "ååºæ",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 65,
       "name": "Alakazam",
       "types": [
@@ -5371,6 +5947,15 @@
           "chance": 1.88
         }
       ]
+    },
+    {
+      "id": 65,
+      "name": "è¡å°",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 66,
@@ -5483,6 +6068,15 @@
       ]
     },
     {
+      "id": 66,
+      "name": "èå",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 67,
       "name": "Machoke",
       "types": [
@@ -5537,6 +6131,15 @@
       ]
     },
     {
+      "id": 67,
+      "name": "è±ªå",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 68,
       "name": "Machamp",
       "types": [
@@ -5589,6 +6192,15 @@
           "chance": 10.2
         }
       ]
+    },
+    {
+      "id": 68,
+      "name": "æªå",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 69,
@@ -5760,6 +6372,15 @@
       ]
     },
     {
+      "id": 69,
+      "name": "åå­è½",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 70,
       "name": "Weepinbell",
       "types": [
@@ -5817,6 +6438,15 @@
       ]
     },
     {
+      "id": 70,
+      "name": "å£åè±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 71,
       "name": "Victreebel",
       "types": [
@@ -5872,6 +6502,15 @@
           "chance": 4.85
         }
       ]
+    },
+    {
+      "id": 71,
+      "name": "å¤§é£è±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 72,
@@ -6015,6 +6654,15 @@
       ]
     },
     {
+      "id": 72,
+      "name": "ççæ°´æ¯",
+      "types": [
+        "Água",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 73,
       "name": "Tentacruel",
       "types": [
@@ -6056,6 +6704,15 @@
           "chance": 3.76
         }
       ]
+    },
+    {
+      "id": 73,
+      "name": "æ¯åºæ°´æ¯",
+      "types": [
+        "Água",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 74,
@@ -6115,6 +6772,15 @@
       ]
     },
     {
+      "id": 74,
+      "name": "å°æ³ç³",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 75,
       "name": "Graveler",
       "types": [
@@ -6158,6 +6824,15 @@
       ]
     },
     {
+      "id": 75,
+      "name": "ééç³",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 76,
       "name": "Golem",
       "types": [
@@ -6199,6 +6874,15 @@
           "chance": 10.2
         }
       ]
+    },
+    {
+      "id": 76,
+      "name": "ééå²©",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 77,
@@ -6311,6 +6995,15 @@
       ]
     },
     {
+      "id": 77,
+      "name": "å°ç«é©¬",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 78,
       "name": "Rapidash",
       "types": [
@@ -6349,6 +7042,15 @@
           "chance": 4.08
         }
       ]
+    },
+    {
+      "id": 78,
+      "name": "çç°é©¬",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 79,
@@ -6464,6 +7166,15 @@
       ]
     },
     {
+      "id": 79,
+      "name": "ååå½",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 80,
       "name": "Slowbro",
       "types": [
@@ -6505,6 +7216,15 @@
           "chance": 4.37
         }
       ]
+    },
+    {
+      "id": 80,
+      "name": "åå£³å½",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 81,
@@ -6578,6 +7298,15 @@
       ]
     },
     {
+      "id": 81,
+      "name": "å°ç£æª",
+      "types": [
+        "Elétrico",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 82,
       "name": "Magneton",
       "types": [
@@ -6633,6 +7362,15 @@
           "chance": 3.96
         }
       ]
+    },
+    {
+      "id": 82,
+      "name": "ä¸åä¸ç£æª",
+      "types": [
+        "Elétrico",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 83,
@@ -6804,6 +7542,15 @@
       ]
     },
     {
+      "id": 83,
+      "name": "å¤§è±é¸­",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 84,
       "name": "Doduo",
       "types": [
@@ -6917,6 +7664,15 @@
       ]
     },
     {
+      "id": 84,
+      "name": "åå",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 85,
       "name": "Dodrio",
       "types": [
@@ -6958,6 +7714,15 @@
           "chance": 4.08
         }
       ]
+    },
+    {
+      "id": 85,
+      "name": "ååå©",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 86,
@@ -7028,6 +7793,15 @@
       ]
     },
     {
+      "id": 86,
+      "name": "å°æµ·ç®",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 87,
       "name": "Dewgong",
       "types": [
@@ -7069,6 +7843,15 @@
           "chance": 3.76
         }
       ]
+    },
+    {
+      "id": 87,
+      "name": "ç½æµ·ç®",
+      "types": [
+        "Água",
+        "Gelo"
+      ],
+      "maps": []
     },
     {
       "id": 88,
@@ -7265,6 +8048,15 @@
       ]
     },
     {
+      "id": 88,
+      "name": "è­æ³¥",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 89,
       "name": "Muk",
       "types": [
@@ -7331,6 +8123,15 @@
           "chance": 9.9
         }
       ]
+    },
+    {
+      "id": 89,
+      "name": "è­è­æ³¥",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 90,
@@ -7471,6 +8272,15 @@
       ]
     },
     {
+      "id": 90,
+      "name": "å¤§èè´",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 91,
       "name": "Cloyster",
       "types": [
@@ -7542,6 +8352,15 @@
       ]
     },
     {
+      "id": 91,
+      "name": "åºç²è´",
+      "types": [
+        "Água",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 92,
       "name": "Gastly",
       "types": [
@@ -7625,6 +8444,15 @@
           "chance": 2.41
         }
       ]
+    },
+    {
+      "id": 92,
+      "name": "é¬¼æ¯",
+      "types": [
+        "Fantasma",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 93,
@@ -7712,6 +8540,15 @@
       ]
     },
     {
+      "id": 93,
+      "name": "é¬¼æ¯é",
+      "types": [
+        "Fantasma",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 94,
       "name": "Gengar",
       "types": [
@@ -7781,6 +8618,15 @@
           "chance": 10.1
         }
       ]
+    },
+    {
+      "id": 94,
+      "name": "è¿é¬¼",
+      "types": [
+        "Fantasma",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 95,
@@ -7840,6 +8686,15 @@
       ]
     },
     {
+      "id": 95,
+      "name": "å¤§å²©è",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 96,
       "name": "Drowzee",
       "types": [
@@ -7894,6 +8749,15 @@
       ]
     },
     {
+      "id": 96,
+      "name": "å¬ç è²",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 97,
       "name": "Hypno",
       "types": [
@@ -7946,6 +8810,15 @@
           "chance": 14.2
         }
       ]
+    },
+    {
+      "id": 97,
+      "name": "å¼æ¢¦è²äºº",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 98,
@@ -8072,6 +8945,15 @@
       ]
     },
     {
+      "id": 98,
+      "name": "å¤§é³è¹",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 99,
       "name": "Kingler",
       "types": [
@@ -8110,6 +8992,15 @@
           "chance": 4.08
         }
       ]
+    },
+    {
+      "id": 99,
+      "name": "å·¨é³è¹",
+      "types": [
+        "Água",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 100,
@@ -8208,6 +9099,15 @@
       ]
     },
     {
+      "id": 100,
+      "name": "é¹é³çµç",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 101,
       "name": "Electrode",
       "types": [
@@ -8260,6 +9160,15 @@
           "chance": 3.96
         }
       ]
+    },
+    {
+      "id": 101,
+      "name": "é¡½ç®é·å¼¹",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 102,
@@ -8417,6 +9326,15 @@
       ]
     },
     {
+      "id": 102,
+      "name": "èè",
+      "types": [
+        "Planta",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 103,
       "name": "Exeggutor",
       "types": [
@@ -8514,6 +9432,15 @@
           "chance": 9.39
         }
       ]
+    },
+    {
+      "id": 103,
+      "name": "æ¤°èæ ",
+      "types": [
+        "Planta",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 104,
@@ -8626,6 +9553,15 @@
       ]
     },
     {
+      "id": 104,
+      "name": "å¡æå¡æ",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 105,
       "name": "Marowak",
       "types": [
@@ -8666,6 +9602,15 @@
       ]
     },
     {
+      "id": 105,
+      "name": "åå¦åå¦",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 106,
       "name": "Hitmonlee",
       "types": [
@@ -8720,6 +9665,15 @@
       ]
     },
     {
+      "id": 106,
+      "name": "é£è¿é",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 107,
       "name": "Hitmonchan",
       "types": [
@@ -8772,6 +9726,15 @@
           "chance": 3.33
         }
       ]
+    },
+    {
+      "id": 107,
+      "name": "å¿«æ³é",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 108,
@@ -8896,6 +9859,15 @@
           "chance": 1.5
         }
       ]
+    },
+    {
+      "id": 108,
+      "name": "å¤§èå¤´",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 109,
@@ -9120,6 +10092,15 @@
       ]
     },
     {
+      "id": 109,
+      "name": "ç¦æ¯å¼¹",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 110,
       "name": "Weezing",
       "types": [
@@ -9230,6 +10211,15 @@
       ]
     },
     {
+      "id": 110,
+      "name": "åå¼¹ç¦æ¯",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 111,
       "name": "Rhyhorn",
       "types": [
@@ -9329,6 +10319,15 @@
       ]
     },
     {
+      "id": 111,
+      "name": "ç¬è§çç",
+      "types": [
+        "Terra",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 112,
       "name": "Rhydon",
       "types": [
@@ -9370,6 +10369,15 @@
           "chance": 1.33
         }
       ]
+    },
+    {
+      "id": 112,
+      "name": "é»è§çå½",
+      "types": [
+        "Terra",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 113,
@@ -9424,6 +10432,15 @@
           "chance": 0.63
         }
       ]
+    },
+    {
+      "id": 113,
+      "name": "åå©è",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 114,
@@ -9662,6 +10679,15 @@
       ]
     },
     {
+      "id": 114,
+      "name": "èè¤æª",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 115,
       "name": "Kangaskhan",
       "types": [
@@ -9700,6 +10726,15 @@
           "chance": 3.0
         }
       ]
+    },
+    {
+      "id": 115,
+      "name": "è¢å½",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 116,
@@ -9784,6 +10819,15 @@
       ]
     },
     {
+      "id": 116,
+      "name": "å¢¨æµ·é©¬",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 117,
       "name": "Seadra",
       "types": [
@@ -9822,6 +10866,15 @@
           "chance": 3.76
         }
       ]
+    },
+    {
+      "id": 117,
+      "name": "æµ·åºé¾",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 118,
@@ -10032,6 +11085,15 @@
       ]
     },
     {
+      "id": 118,
+      "name": "è§éé±¼",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 119,
       "name": "Seaking",
       "types": [
@@ -10084,6 +11146,15 @@
           "chance": 4.02
         }
       ]
+    },
+    {
+      "id": 119,
+      "name": "éé±¼ç",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 120,
@@ -10182,6 +11253,15 @@
       ]
     },
     {
+      "id": 120,
+      "name": "æµ·ææ",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 121,
       "name": "Starmie",
       "types": [
@@ -10251,6 +11331,15 @@
           "chance": 14.0
         }
       ]
+    },
+    {
+      "id": 121,
+      "name": "å®ç³æµ·æ",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 122,
@@ -10380,6 +11469,15 @@
       ]
     },
     {
+      "id": 122,
+      "name": "é­å¢äººå¶",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 123,
       "name": "Scyther",
       "types": [
@@ -10465,6 +11563,15 @@
       ]
     },
     {
+      "id": 123,
+      "name": "é£å¤©è³è",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 124,
       "name": "Jynx",
       "types": [
@@ -10536,6 +11643,15 @@
       ]
     },
     {
+      "id": 124,
+      "name": "è¿·åå§",
+      "types": [
+        "Gelo",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 125,
       "name": "Electabuzz",
       "types": [
@@ -10576,6 +11692,15 @@
       ]
     },
     {
+      "id": 125,
+      "name": "çµå»å½",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 126,
       "name": "Magmar",
       "types": [
@@ -10614,6 +11739,15 @@
           "chance": 2.21
         }
       ]
+    },
+    {
+      "id": 126,
+      "name": "é¸­å´ç«å½",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 127,
@@ -10740,6 +11874,15 @@
       ]
     },
     {
+      "id": 127,
+      "name": "å¯ç½æ¯",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 128,
       "name": "Tauros",
       "types": [
@@ -10806,6 +11949,15 @@
           "chance": 0.47
         }
       ]
+    },
+    {
+      "id": 128,
+      "name": "è¯æ³°ç½",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 129,
@@ -10960,6 +12112,15 @@
       ]
     },
     {
+      "id": 129,
+      "name": "é²¤é±¼ç",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 130,
       "name": "Gyarados",
       "types": [
@@ -11057,6 +12218,15 @@
           "chance": 14.0
         }
       ]
+    },
+    {
+      "id": 130,
+      "name": "æ´é²¤é¾",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 131,
@@ -11158,6 +12328,15 @@
       ]
     },
     {
+      "id": 131,
+      "name": "ææ®ææ¯",
+      "types": [
+        "Água",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 132,
       "name": "Ditto",
       "types": [
@@ -11196,6 +12375,14 @@
           "chance": 3.0
         }
       ]
+    },
+    {
+      "id": 132,
+      "name": "ç¾åæª",
+      "types": [
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 133,
@@ -11266,6 +12453,15 @@
       ]
     },
     {
+      "id": 133,
+      "name": "ä¼å¸",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 134,
       "name": "Vaporeon",
       "types": [
@@ -11306,6 +12502,15 @@
       ]
     },
     {
+      "id": 134,
+      "name": "æ°´ä¼å¸",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 135,
       "name": "Jolteon",
       "types": [
@@ -11346,6 +12551,15 @@
       ]
     },
     {
+      "id": 135,
+      "name": "é·ä¼å¸",
+      "types": [
+        "Elétrico",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 136,
       "name": "Flareon",
       "types": [
@@ -11384,6 +12598,15 @@
           "chance": 0.38
         }
       ]
+    },
+    {
+      "id": 136,
+      "name": "ç«ä¼å¸",
+      "types": [
+        "Fogo",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 137,
@@ -11466,6 +12689,15 @@
           "chance": 3.0
         }
       ]
+    },
+    {
+      "id": 137,
+      "name": "å¤è¾¹å½",
+      "types": [
+        "Normal",
+        "Elétrico"
+      ],
+      "maps": []
     },
     {
       "id": 138,
@@ -11553,6 +12785,15 @@
       ]
     },
     {
+      "id": 138,
+      "name": "èç³å½",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 139,
       "name": "Omastar",
       "types": [
@@ -11622,6 +12863,15 @@
           "chance": 1.0
         }
       ]
+    },
+    {
+      "id": 139,
+      "name": "å¤åºèç³å½",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 140,
@@ -11765,6 +13015,15 @@
       ]
     },
     {
+      "id": 140,
+      "name": "åç³ç",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 141,
       "name": "Kabutops",
       "types": [
@@ -11806,6 +13065,15 @@
           "chance": 0.4
         }
       ]
+    },
+    {
+      "id": 141,
+      "name": "é°åç",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 142,
@@ -11865,6 +13133,15 @@
       ]
     },
     {
+      "id": 142,
+      "name": "åç³ç¿¼é¾",
+      "types": [
+        "Pedra",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 143,
       "name": "Snorlax",
       "types": [
@@ -11919,6 +13196,24 @@
       ]
     },
     {
+      "id": 143,
+      "name": "å¡æ¯å½",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 144,
+      "name": "Articuno",
+      "types": [
+        "Gelo",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 144,
       "name": "Articuno",
       "types": [
@@ -11938,7 +13233,7 @@
     },
     {
       "id": 144,
-      "name": "Articuno",
+      "name": "æ¥å»é¸",
       "types": [
         "Gelo",
         "Voador"
@@ -11966,6 +13261,15 @@
     {
       "id": 145,
       "name": "Zapdos",
+      "types": [
+        "Elétrico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 145,
+      "name": "éªçµé¸",
       "types": [
         "Elétrico",
         "Voador"
@@ -11993,6 +13297,15 @@
     {
       "id": 146,
       "name": "Moltres",
+      "types": [
+        "Fogo",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 146,
+      "name": "ç«ç°é¸",
       "types": [
         "Fogo",
         "Voador"
@@ -12236,6 +13549,15 @@
       ]
     },
     {
+      "id": 147,
+      "name": "è¿·ä½ é¾",
+      "types": [
+        "Dragão",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 148,
       "name": "Dragonair",
       "types": [
@@ -12360,6 +13682,24 @@
       ]
     },
     {
+      "id": 148,
+      "name": "ååé¾",
+      "types": [
+        "Dragão",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 149,
+      "name": "Dragonite",
+      "types": [
+        "Dragão",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 149,
       "name": "Dragonite",
       "types": [
@@ -12379,7 +13719,7 @@
     },
     {
       "id": 149,
-      "name": "Dragonite",
+      "name": "å¿«é¾",
       "types": [
         "Dragão",
         "Voador"
@@ -12411,6 +13751,23 @@
       "maps": []
     },
     {
+      "id": 150,
+      "name": "è¶æ¢¦",
+      "types": [
+        "Psíquico",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
+      "id": 151,
+      "name": "Mew",
+      "types": [
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 151,
       "name": "Mew",
       "types": [
@@ -12428,9 +13785,10 @@
     },
     {
       "id": 151,
-      "name": "Mew",
+      "name": "æ¢¦å¹»",
       "types": [
-        "Psíquico"
+        "Psíquico",
+        "Normal"
       ],
       "maps": []
     },
@@ -12573,6 +13931,15 @@
       ]
     },
     {
+      "id": 152,
+      "name": "èèå¶",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 153,
       "name": "Bayleef",
       "types": [
@@ -12669,6 +14036,15 @@
       ]
     },
     {
+      "id": 153,
+      "name": "ææ¡å¶",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 154,
       "name": "Meganium",
       "types": [
@@ -12707,6 +14083,15 @@
           "chance": 0.63
         }
       ]
+    },
+    {
+      "id": 154,
+      "name": "å¤§ç«ºèµ",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 155,
@@ -12833,6 +14218,15 @@
       ]
     },
     {
+      "id": 155,
+      "name": "ç«çé¼",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 156,
       "name": "Quilava",
       "types": [
@@ -12901,6 +14295,15 @@
       ]
     },
     {
+      "id": 156,
+      "name": "ç«å²©é¼",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 157,
       "name": "Typhlosion",
       "types": [
@@ -12939,6 +14342,15 @@
           "chance": 1.67
         }
       ]
+    },
+    {
+      "id": 157,
+      "name": "ç«æ´å½",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 158,
@@ -13009,6 +14421,15 @@
       ]
     },
     {
+      "id": 158,
+      "name": "å°é¯é³",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 159,
       "name": "Croconaw",
       "types": [
@@ -13049,6 +14470,15 @@
       ]
     },
     {
+      "id": 159,
+      "name": "èé³",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 160,
       "name": "Feraligatr",
       "types": [
@@ -13087,6 +14517,15 @@
           "chance": 2.14
         }
       ]
+    },
+    {
+      "id": 160,
+      "name": "å¤§åé³",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 161,
@@ -13185,6 +14624,15 @@
       ]
     },
     {
+      "id": 161,
+      "name": "å°¾ç«",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 162,
       "name": "Furret",
       "types": [
@@ -13279,6 +14727,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 162,
+      "name": "å¤§å°¾ç«",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 163,
@@ -13520,6 +14977,15 @@
       ]
     },
     {
+      "id": 163,
+      "name": "åå",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 164,
       "name": "Noctowl",
       "types": [
@@ -13631,6 +15097,15 @@
           "chance": 13.0
         }
       ]
+    },
+    {
+      "id": 164,
+      "name": "ç«å¤´å¤é¹°",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 165,
@@ -13886,6 +15361,15 @@
       ]
     },
     {
+      "id": 165,
+      "name": "è­ç¢è«",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 166,
       "name": "Ledian",
       "types": [
@@ -14067,6 +15551,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 166,
+      "name": "å®ç¢è«",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 167,
@@ -14378,6 +15871,15 @@
       ]
     },
     {
+      "id": 167,
+      "name": "åä¸è",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 168,
       "name": "Ariados",
       "types": [
@@ -14575,6 +16077,15 @@
       ]
     },
     {
+      "id": 168,
+      "name": "é¿å©å¤æ¯",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 169,
       "name": "Crobat",
       "types": [
@@ -14616,6 +16127,15 @@
           "chance": 18.5
         }
       ]
+    },
+    {
+      "id": 169,
+      "name": "åå­è",
+      "types": [
+        "Veneno",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 170,
@@ -14689,6 +16209,15 @@
       ]
     },
     {
+      "id": 170,
+      "name": "ç¯ç¬¼é±¼",
+      "types": [
+        "Água",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
       "id": 171,
       "name": "Lanturn",
       "types": [
@@ -14730,6 +16259,15 @@
           "chance": 14.2
         }
       ]
+    },
+    {
+      "id": 171,
+      "name": "çµç¯æª",
+      "types": [
+        "Água",
+        "Elétrico"
+      ],
+      "maps": []
     },
     {
       "id": 172,
@@ -14842,6 +16380,15 @@
       ]
     },
     {
+      "id": 172,
+      "name": "ç®ä¸",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 173,
       "name": "Cleffa",
       "types": [
@@ -14880,6 +16427,15 @@
           "chance": 2.67
         }
       ]
+    },
+    {
+      "id": 173,
+      "name": "ç®å®å®",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 174,
@@ -15079,6 +16635,15 @@
       ]
     },
     {
+      "id": 174,
+      "name": "å®å®ä¸",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 175,
       "name": "Togepi",
       "types": [
@@ -15217,6 +16782,15 @@
       ]
     },
     {
+      "id": 175,
+      "name": "æ³¢åæ¯",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 176,
       "name": "Togetic",
       "types": [
@@ -15258,6 +16832,15 @@
           "chance": 6.15
         }
       ]
+    },
+    {
+      "id": 176,
+      "name": "æ³¢ååºå¤",
+      "types": [
+        "Fada",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 177,
@@ -15345,6 +16928,15 @@
       ]
     },
     {
+      "id": 177,
+      "name": "å¤©ç¶é",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 178,
       "name": "Xatu",
       "types": [
@@ -15400,6 +16992,15 @@
           "chance": 13.0
         }
       ]
+    },
+    {
+      "id": 178,
+      "name": "å¤©ç¶é¸",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 179,
@@ -15526,6 +17127,15 @@
       ]
     },
     {
+      "id": 179,
+      "name": "å©å©ç¾",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 180,
       "name": "Flaaffy",
       "types": [
@@ -15636,6 +17246,15 @@
       ]
     },
     {
+      "id": 180,
+      "name": "è¸è¸ç¾",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 181,
       "name": "Ampharos",
       "types": [
@@ -15702,6 +17321,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 181,
+      "name": "çµé¾",
+      "types": [
+        "Elétrico",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 182,
@@ -15800,6 +17428,15 @@
       ]
     },
     {
+      "id": 182,
+      "name": "ç¾ä¸½è±",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 183,
       "name": "Marill",
       "types": [
@@ -15857,6 +17494,15 @@
       ]
     },
     {
+      "id": 183,
+      "name": "çåé²",
+      "types": [
+        "Água",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 184,
       "name": "Azumarill",
       "types": [
@@ -15898,6 +17544,15 @@
           "chance": 14.4
         }
       ]
+    },
+    {
+      "id": 184,
+      "name": "çåé²ä¸½",
+      "types": [
+        "Água",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 185,
@@ -15968,6 +17623,15 @@
       ]
     },
     {
+      "id": 185,
+      "name": "æ ææª",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 186,
       "name": "Politoed",
       "types": [
@@ -16006,6 +17670,15 @@
           "chance": 14.2
         }
       ]
+    },
+    {
+      "id": 186,
+      "name": "èé¦èç",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 187,
@@ -16331,6 +18004,15 @@
       ]
     },
     {
+      "id": 187,
+      "name": "æ¯½å­è",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 188,
       "name": "Skiploom",
       "types": [
@@ -16514,6 +18196,15 @@
       ]
     },
     {
+      "id": 188,
+      "name": "æ¯½å­è±",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 189,
       "name": "Jumpluff",
       "types": [
@@ -16641,6 +18332,15 @@
       ]
     },
     {
+      "id": 189,
+      "name": "æ¯½å­æ£",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 190,
       "name": "Aipom",
       "types": [
@@ -16735,6 +18435,15 @@
           "chance": 6.58
         }
       ]
+    },
+    {
+      "id": 190,
+      "name": "é¿å°¾æªæ",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 191,
@@ -16931,6 +18640,15 @@
       ]
     },
     {
+      "id": 191,
+      "name": "åæ¥ç§å­",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 192,
       "name": "Sunflora",
       "types": [
@@ -17081,6 +18799,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 192,
+      "name": "åæ¥è±æª",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 193,
@@ -17238,6 +18965,15 @@
       ]
     },
     {
+      "id": 193,
+      "name": "è»è»è",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 194,
       "name": "Wooper",
       "types": [
@@ -17323,6 +19059,15 @@
       ]
     },
     {
+      "id": 194,
+      "name": "ä¹æ³¢",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 195,
       "name": "Quagsire",
       "types": [
@@ -17366,6 +19111,15 @@
       ]
     },
     {
+      "id": 195,
+      "name": "æ²¼ç",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 196,
       "name": "Espeon",
       "types": [
@@ -17434,6 +19188,15 @@
       ]
     },
     {
+      "id": 196,
+      "name": "å¤ªé³ä¼å¸",
+      "types": [
+        "Psíquico",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 197,
       "name": "Umbreon",
       "types": [
@@ -17500,6 +19263,15 @@
           "chance": 1.5
         }
       ]
+    },
+    {
+      "id": 197,
+      "name": "æäº®ä¼å¸",
+      "types": [
+        "Sombrio",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 198,
@@ -17615,6 +19387,15 @@
       ]
     },
     {
+      "id": 198,
+      "name": "é»æé¸¦",
+      "types": [
+        "Sombrio",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 199,
       "name": "Slowking",
       "types": [
@@ -17672,6 +19453,15 @@
       ]
     },
     {
+      "id": 199,
+      "name": "ååç",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 200,
       "name": "Misdreavus",
       "types": [
@@ -17724,6 +19514,15 @@
           "chance": 0.73
         }
       ]
+    },
+    {
+      "id": 200,
+      "name": "æ¢¦å¦",
+      "types": [
+        "Fantasma",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 201,
@@ -17892,6 +19691,15 @@
       ]
     },
     {
+      "id": 201,
+      "name": "æªç¥å¾è¾",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 202,
       "name": "Wobbuffet",
       "types": [
@@ -17930,6 +19738,15 @@
           "chance": 7.27
         }
       ]
+    },
+    {
+      "id": 202,
+      "name": "æç¶ç¿",
+      "types": [
+        "Psíquico",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 203,
@@ -17987,6 +19804,15 @@
           "chance": 0.64
         }
       ]
+    },
+    {
+      "id": 203,
+      "name": "éºéºå¥",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 204,
@@ -18351,6 +20177,15 @@
       ]
     },
     {
+      "id": 204,
+      "name": "æ¦æç",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 205,
       "name": "Forretress",
       "types": [
@@ -18520,6 +20355,15 @@
       ]
     },
     {
+      "id": 205,
+      "name": "ä½çææ¯",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 206,
       "name": "Dunsparce",
       "types": [
@@ -18558,6 +20402,15 @@
           "chance": 1.94
         }
       ]
+    },
+    {
+      "id": 206,
+      "name": "åé¾å¼å¼",
+      "types": [
+        "Normal",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 207,
@@ -18673,6 +20526,15 @@
       ]
     },
     {
+      "id": 207,
+      "name": "å¤©è",
+      "types": [
+        "Terra",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 208,
       "name": "Steelix",
       "types": [
@@ -18714,6 +20576,15 @@
           "chance": 2.56
         }
       ]
+    },
+    {
+      "id": 208,
+      "name": "å¤§é¢è",
+      "types": [
+        "Aço",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 209,
@@ -18826,6 +20697,15 @@
       ]
     },
     {
+      "id": 209,
+      "name": "å¸é²",
+      "types": [
+        "Fada",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 210,
       "name": "Granbull",
       "types": [
@@ -18864,6 +20744,15 @@
           "chance": 2.37
         }
       ]
+    },
+    {
+      "id": 210,
+      "name": "å¸é²ç",
+      "types": [
+        "Fada",
+        "Fogo"
+      ],
+      "maps": []
     },
     {
       "id": 211,
@@ -18935,6 +20824,15 @@
           "chance": 0.76
         }
       ]
+    },
+    {
+      "id": 211,
+      "name": "åéé±¼",
+      "types": [
+        "Água",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 212,
@@ -19078,6 +20976,15 @@
       ]
     },
     {
+      "id": 212,
+      "name": "å·¨é³è³è",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 213,
       "name": "Shuckle",
       "types": [
@@ -19205,6 +21112,15 @@
       ]
     },
     {
+      "id": 213,
+      "name": "å£¶å£¶",
+      "types": [
+        "Inseto",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 214,
       "name": "Heracross",
       "types": [
@@ -19288,6 +21204,15 @@
           "chance": 0.73
         }
       ]
+    },
+    {
+      "id": 214,
+      "name": "èµ«æåç½æ¯",
+      "types": [
+        "Inseto",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 215,
@@ -19459,6 +21384,15 @@
       ]
     },
     {
+      "id": 215,
+      "name": "çæ",
+      "types": [
+        "Sombrio",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 216,
       "name": "Teddiursa",
       "types": [
@@ -19569,6 +21503,15 @@
       ]
     },
     {
+      "id": 216,
+      "name": "çå®å®",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 217,
       "name": "Ursaring",
       "types": [
@@ -19607,6 +21550,15 @@
           "chance": 6.67
         }
       ]
+    },
+    {
+      "id": 217,
+      "name": "ååç",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 218,
@@ -19747,6 +21699,15 @@
       ]
     },
     {
+      "id": 218,
+      "name": "çå²©è«",
+      "types": [
+        "Fogo",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 219,
       "name": "Magcargo",
       "types": [
@@ -19802,6 +21763,15 @@
           "chance": 13.8
         }
       ]
+    },
+    {
+      "id": 219,
+      "name": "çå²©èç",
+      "types": [
+        "Fogo",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 220,
@@ -19987,6 +21957,15 @@
       ]
     },
     {
+      "id": 220,
+      "name": "å°å±±çª",
+      "types": [
+        "Gelo",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 221,
       "name": "Piloswine",
       "types": [
@@ -20100,6 +22079,15 @@
       ]
     },
     {
+      "id": 221,
+      "name": "é¿æ¯çª",
+      "types": [
+        "Gelo",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 222,
       "name": "Corsola",
       "types": [
@@ -20169,6 +22157,15 @@
           "chance": 4.85
         }
       ]
+    },
+    {
+      "id": 222,
+      "name": "å¤ªé³çç",
+      "types": [
+        "Água",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 223,
@@ -20267,6 +22264,15 @@
       ]
     },
     {
+      "id": 223,
+      "name": "éç®é±¼",
+      "types": [
+        "Água",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 224,
       "name": "Octillery",
       "types": [
@@ -20319,6 +22325,15 @@
           "chance": 5.67
         }
       ]
+    },
+    {
+      "id": 224,
+      "name": "ç« é±¼æ¡¶",
+      "types": [
+        "Água",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 225,
@@ -20490,6 +22505,15 @@
       ]
     },
     {
+      "id": 225,
+      "name": "ä¿¡ä½¿é¸",
+      "types": [
+        "Gelo",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 226,
       "name": "Mantine",
       "types": [
@@ -20531,6 +22555,15 @@
           "chance": 7.62
         }
       ]
+    },
+    {
+      "id": 226,
+      "name": "å·¨ç¿é£é±¼",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 227,
@@ -20730,6 +22763,15 @@
       ]
     },
     {
+      "id": 227,
+      "name": "çç²é¸",
+      "types": [
+        "Aço",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 228,
       "name": "Houndour",
       "types": [
@@ -20927,6 +22969,15 @@
       ]
     },
     {
+      "id": 228,
+      "name": "æ´é²æ¯",
+      "types": [
+        "Sombrio",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 229,
       "name": "Houndoom",
       "types": [
@@ -20970,6 +23021,15 @@
       ]
     },
     {
+      "id": 229,
+      "name": "é»é²å",
+      "types": [
+        "Sombrio",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 230,
       "name": "Kingdra",
       "types": [
@@ -21011,6 +23071,15 @@
           "chance": 5.67
         }
       ]
+    },
+    {
+      "id": 230,
+      "name": "åºé¾ç",
+      "types": [
+        "Água",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 231,
@@ -21165,6 +23234,15 @@
       ]
     },
     {
+      "id": 231,
+      "name": "å°å°è±¡",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 232,
       "name": "Donphan",
       "types": [
@@ -21247,6 +23325,15 @@
       ]
     },
     {
+      "id": 232,
+      "name": "é¡¿ç²",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 233,
       "name": "Porygon2",
       "types": [
@@ -21301,6 +23388,15 @@
       ]
     },
     {
+      "id": 233,
+      "name": "å¤è¾¹å½2å",
+      "types": [
+        "Normal",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
       "id": 234,
       "name": "Stantler",
       "types": [
@@ -21341,6 +23437,15 @@
       ]
     },
     {
+      "id": 234,
+      "name": "æè§é¹¿",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 235,
       "name": "Smeargle",
       "types": [
@@ -21379,6 +23484,14 @@
           "chance": 1.94
         }
       ]
+    },
+    {
+      "id": 235,
+      "name": "å¾å¾ç¬",
+      "types": [
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 236,
@@ -21463,6 +23576,15 @@
       ]
     },
     {
+      "id": 236,
+      "name": "æ çå°å­",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 237,
       "name": "Hitmontop",
       "types": [
@@ -21515,6 +23637,15 @@
           "chance": 5.93
         }
       ]
+    },
+    {
+      "id": 237,
+      "name": "æèé",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 238,
@@ -21644,6 +23775,15 @@
       ]
     },
     {
+      "id": 238,
+      "name": "è¿·åå¨",
+      "types": [
+        "Gelo",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 239,
       "name": "Elekid",
       "types": [
@@ -21682,6 +23822,15 @@
           "chance": 1.94
         }
       ]
+    },
+    {
+      "id": 239,
+      "name": "çµå»æª",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 240,
@@ -21724,6 +23873,15 @@
       ]
     },
     {
+      "id": 240,
+      "name": "é¸­å´å®å®",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 241,
       "name": "Miltank",
       "types": [
@@ -21762,6 +23920,15 @@
           "chance": 4.85
         }
       ]
+    },
+    {
+      "id": 241,
+      "name": "å¤§å¥¶ç½",
+      "types": [
+        "Normal",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 242,
@@ -21804,6 +23971,23 @@
       ]
     },
     {
+      "id": 242,
+      "name": "å¹¸ç¦è",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
+      "id": 243,
+      "name": "Raikou",
+      "types": [
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
       "id": 243,
       "name": "Raikou",
       "types": [
@@ -21821,9 +24005,10 @@
     },
     {
       "id": 243,
-      "name": "Raikou",
+      "name": "é·å¬",
       "types": [
-        "Elétrico"
+        "Elétrico",
+        "Normal"
       ],
       "maps": []
     },
@@ -21852,6 +24037,23 @@
       "maps": []
     },
     {
+      "id": 244,
+      "name": "çå¸",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 245,
+      "name": "Suicune",
+      "types": [
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 245,
       "name": "Suicune",
       "types": [
@@ -21869,9 +24071,10 @@
     },
     {
       "id": 245,
-      "name": "Suicune",
+      "name": "æ°´å",
       "types": [
-        "Água"
+        "Água",
+        "Voador"
       ],
       "maps": []
     },
@@ -22101,6 +24304,15 @@
       ]
     },
     {
+      "id": 246,
+      "name": "å¹¼åºææ¯",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 247,
       "name": "Pupitar",
       "types": [
@@ -22242,6 +24454,15 @@
       ]
     },
     {
+      "id": 247,
+      "name": "æ²åºææ¯",
+      "types": [
+        "Pedra",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 248,
       "name": "Tyranitar",
       "types": [
@@ -22327,6 +24548,24 @@
       ]
     },
     {
+      "id": 248,
+      "name": "ç­åºææ¯",
+      "types": [
+        "Pedra",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
+      "id": 249,
+      "name": "Lugia",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 249,
       "name": "Lugia",
       "types": [
@@ -22346,7 +24585,7 @@
     },
     {
       "id": 249,
-      "name": "Lugia",
+      "name": "æ´å¥äº",
       "types": [
         "Psíquico",
         "Voador"
@@ -22374,6 +24613,15 @@
     {
       "id": 250,
       "name": "Ho Oh",
+      "types": [
+        "Fogo",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 250,
+      "name": "å¤ç",
       "types": [
         "Fogo",
         "Voador"
@@ -22401,6 +24649,15 @@
     {
       "id": 251,
       "name": "Celebi",
+      "types": [
+        "Psíquico",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
+      "id": 251,
+      "name": "æ¶ææ¯",
       "types": [
         "Psíquico",
         "Planta"
@@ -22462,6 +24719,15 @@
       ]
     },
     {
+      "id": 252,
+      "name": "æ¨å®å®«",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 253,
       "name": "Grovyle",
       "types": [
@@ -22516,6 +24782,15 @@
       ]
     },
     {
+      "id": 253,
+      "name": "æ£®æè¥è´",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 254,
       "name": "Sceptile",
       "types": [
@@ -22554,6 +24829,15 @@
           "chance": 1.88
         }
       ]
+    },
+    {
+      "id": 254,
+      "name": "è¥è´ç",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 255,
@@ -22638,6 +24922,15 @@
       ]
     },
     {
+      "id": 255,
+      "name": "ç«ç¨é¸¡",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 256,
       "name": "Combusken",
       "types": [
@@ -22709,6 +25002,15 @@
       ]
     },
     {
+      "id": 256,
+      "name": "åå£®é¸¡",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 257,
       "name": "Blaziken",
       "types": [
@@ -22778,6 +25080,15 @@
           "chance": 1.25
         }
       ]
+    },
+    {
+      "id": 257,
+      "name": "ç«ç°é¸¡",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 258,
@@ -22876,6 +25187,15 @@
       ]
     },
     {
+      "id": 258,
+      "name": "æ°´è·é±¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 259,
       "name": "Marshtomp",
       "types": [
@@ -22961,6 +25281,15 @@
       ]
     },
     {
+      "id": 259,
+      "name": "æ²¼è·é±¼",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 260,
       "name": "Swampert",
       "types": [
@@ -23030,6 +25359,15 @@
           "chance": 1.88
         }
       ]
+    },
+    {
+      "id": 260,
+      "name": "å·¨æ²¼æª",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 261,
@@ -23184,6 +25522,15 @@
       ]
     },
     {
+      "id": 261,
+      "name": "åç¼ç¬",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 262,
       "name": "Mightyena",
       "types": [
@@ -23250,6 +25597,15 @@
           "chance": 14.7
         }
       ]
+    },
+    {
+      "id": 262,
+      "name": "å¤§ç¼ç¬",
+      "types": [
+        "Sombrio",
+        "Fogo"
+      ],
+      "maps": []
     },
     {
       "id": 263,
@@ -23320,6 +25676,15 @@
       ]
     },
     {
+      "id": 263,
+      "name": "èçº¹ç",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 264,
       "name": "Linoone",
       "types": [
@@ -23360,6 +25725,15 @@
       ]
     },
     {
+      "id": 264,
+      "name": "ç´å²ç",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 265,
       "name": "Wurmple",
       "types": [
@@ -23456,6 +25830,15 @@
       ]
     },
     {
+      "id": 265,
+      "name": "åºå°¾è«",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 266,
       "name": "Silcoon",
       "types": [
@@ -23550,6 +25933,15 @@
           "chance": 3.42
         }
       ]
+    },
+    {
+      "id": 266,
+      "name": "ç²å£³è§",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 267,
@@ -23651,6 +26043,15 @@
       ]
     },
     {
+      "id": 267,
+      "name": "ç©çå¤è¶",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 268,
       "name": "Cascoon",
       "types": [
@@ -23745,6 +26146,15 @@
           "chance": 3.42
         }
       ]
+    },
+    {
+      "id": 268,
+      "name": "ç¾ç²è§",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 269,
@@ -23844,6 +26254,15 @@
           "chance": 9.13
         }
       ]
+    },
+    {
+      "id": 269,
+      "name": "æ¯ç²è¾",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 270,
@@ -23959,6 +26378,15 @@
       ]
     },
     {
+      "id": 270,
+      "name": "è²å¶ç«¥å­",
+      "types": [
+        "Água",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 271,
       "name": "Lombre",
       "types": [
@@ -24058,6 +26486,15 @@
       ]
     },
     {
+      "id": 271,
+      "name": "è²å¸½å°ç«¥",
+      "types": [
+        "Água",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 272,
       "name": "Ludicolo",
       "types": [
@@ -24155,6 +26592,15 @@
           "chance": 10.7
         }
       ]
+    },
+    {
+      "id": 272,
+      "name": "ä¹å¤©æ²³ç«¥",
+      "types": [
+        "Água",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 273,
@@ -24449,6 +26895,15 @@
       ]
     },
     {
+      "id": 273,
+      "name": "æ©¡å®æ",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 274,
       "name": "Nuzleaf",
       "types": [
@@ -24688,6 +27143,15 @@
       ]
     },
     {
+      "id": 274,
+      "name": "é¿é¼»å¶",
+      "types": [
+        "Planta",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 275,
       "name": "Shiftry",
       "types": [
@@ -24885,6 +27349,15 @@
       ]
     },
     {
+      "id": 275,
+      "name": "ç¡ç¾å¤©ç",
+      "types": [
+        "Planta",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 276,
       "name": "Taillow",
       "types": [
@@ -24970,6 +27443,15 @@
       ]
     },
     {
+      "id": 276,
+      "name": "å²éª¨ç",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 277,
       "name": "Swellow",
       "types": [
@@ -25013,6 +27495,15 @@
       ]
     },
     {
+      "id": 277,
+      "name": "å¤§çç",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 278,
       "name": "Wingull",
       "types": [
@@ -25140,6 +27631,15 @@
       ]
     },
     {
+      "id": 278,
+      "name": "é¿ç¿é¸¥",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 279,
       "name": "Pelipper",
       "types": [
@@ -25265,6 +27765,15 @@
           "chance": 5.8
         }
       ]
+    },
+    {
+      "id": 279,
+      "name": "å¤§å´é¸¥",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 280,
@@ -25408,6 +27917,15 @@
       ]
     },
     {
+      "id": 280,
+      "name": "æé²æä¸",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 281,
       "name": "Kirlia",
       "types": [
@@ -25521,6 +28039,15 @@
       ]
     },
     {
+      "id": 281,
+      "name": "å¥é²èå®",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 282,
       "name": "Gardevoir",
       "types": [
@@ -25606,6 +28133,15 @@
       ]
     },
     {
+      "id": 282,
+      "name": "æ²å¥æµ",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 283,
       "name": "Surskit",
       "types": [
@@ -25677,6 +28213,15 @@
       ]
     },
     {
+      "id": 283,
+      "name": "æºæºç³ç",
+      "types": [
+        "Inseto",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 284,
       "name": "Masquerain",
       "types": [
@@ -25732,6 +28277,15 @@
           "chance": 11.8
         }
       ]
+    },
+    {
+      "id": 284,
+      "name": "é¨ç¿è¾",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 285,
@@ -25900,6 +28454,15 @@
       ]
     },
     {
+      "id": 285,
+      "name": "èèè",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 286,
       "name": "Breloom",
       "types": [
@@ -25999,6 +28562,15 @@
       ]
     },
     {
+      "id": 286,
+      "name": "æç¬ è",
+      "types": [
+        "Planta",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 287,
       "name": "Slakoth",
       "types": [
@@ -26053,6 +28625,15 @@
       ]
     },
     {
+      "id": 287,
+      "name": "æäººç­",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 288,
       "name": "Vigoroth",
       "types": [
@@ -26093,6 +28674,15 @@
       ]
     },
     {
+      "id": 288,
+      "name": "è¿å¨ç¿",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 289,
       "name": "Slaking",
       "types": [
@@ -26131,6 +28721,15 @@
           "chance": 1.73
         }
       ]
+    },
+    {
+      "id": 289,
+      "name": "è¯·åç",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 290,
@@ -26274,6 +28873,15 @@
       ]
     },
     {
+      "id": 290,
+      "name": "åå±å¿å£«",
+      "types": [
+        "Inseto",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 291,
       "name": "Ninjask",
       "types": [
@@ -26373,6 +28981,15 @@
       ]
     },
     {
+      "id": 291,
+      "name": "éé¢å¿è",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 292,
       "name": "Shedinja",
       "types": [
@@ -26470,6 +29087,15 @@
           "chance": 3.11
         }
       ]
+    },
+    {
+      "id": 292,
+      "name": "è±å£³å¿è",
+      "types": [
+        "Inseto",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 293,
@@ -26554,6 +29180,15 @@
       ]
     },
     {
+      "id": 293,
+      "name": "åå¦å¦",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 294,
       "name": "Loudred",
       "types": [
@@ -26608,6 +29243,15 @@
       ]
     },
     {
+      "id": 294,
+      "name": "å¼çå¼¹",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 295,
       "name": "Exploud",
       "types": [
@@ -26646,6 +29290,15 @@
           "chance": 13.8
         }
       ]
+    },
+    {
+      "id": 295,
+      "name": "çé³æª",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 296,
@@ -26730,6 +29383,15 @@
       ]
     },
     {
+      "id": 296,
+      "name": "å¹ä¸åå£«",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 297,
       "name": "Hariyama",
       "types": [
@@ -26768,6 +29430,15 @@
           "chance": 3.69
         }
       ]
+    },
+    {
+      "id": 297,
+      "name": "éæåå£«",
+      "types": [
+        "Lutador",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 298,
@@ -26853,6 +29524,15 @@
           "chance": 0.99
         }
       ]
+    },
+    {
+      "id": 298,
+      "name": "é²åä¸½",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 299,
@@ -26993,6 +29673,15 @@
       ]
     },
     {
+      "id": 299,
+      "name": "æåé¼»",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 300,
       "name": "Skitty",
       "types": [
@@ -27047,6 +29736,15 @@
       ]
     },
     {
+      "id": 300,
+      "name": "åå°¾åµ",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 301,
       "name": "Delcatty",
       "types": [
@@ -27099,6 +29797,15 @@
           "chance": 11.3
         }
       ]
+    },
+    {
+      "id": 301,
+      "name": "ä¼éç«",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 302,
@@ -27298,6 +30005,15 @@
       ]
     },
     {
+      "id": 302,
+      "name": "å¾é­ç¼",
+      "types": [
+        "Sombrio",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 303,
       "name": "Mawile",
       "types": [
@@ -27353,6 +30069,15 @@
           "chance": 8.0
         }
       ]
+    },
+    {
+      "id": 303,
+      "name": "å¤§å´å¨",
+      "types": [
+        "Aço",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 304,
@@ -27496,6 +30221,15 @@
       ]
     },
     {
+      "id": 304,
+      "name": "å¯å¯å¤æ",
+      "types": [
+        "Aço",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 305,
       "name": "Lairon",
       "types": [
@@ -27553,6 +30287,15 @@
       ]
     },
     {
+      "id": 305,
+      "name": "å¯å¤æ",
+      "types": [
+        "Aço",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 306,
       "name": "Aggron",
       "types": [
@@ -27594,6 +30337,15 @@
           "chance": 1.24
         }
       ]
+    },
+    {
+      "id": 306,
+      "name": "æ³¢å£«å¯å¤æ",
+      "types": [
+        "Aço",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 307,
@@ -27807,6 +30559,15 @@
       ]
     },
     {
+      "id": 307,
+      "name": "çæ²é£",
+      "types": [
+        "Lutador",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 308,
       "name": "Medicham",
       "types": [
@@ -27920,6 +30681,15 @@
       ]
     },
     {
+      "id": 308,
+      "name": "æ°é·å§",
+      "types": [
+        "Lutador",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 309,
       "name": "Electrike",
       "types": [
@@ -27988,6 +30758,15 @@
       ]
     },
     {
+      "id": 309,
+      "name": "è½é·å½",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 310,
       "name": "Manectric",
       "types": [
@@ -28028,6 +30807,15 @@
       ]
     },
     {
+      "id": 310,
+      "name": "é·çµå½",
+      "types": [
+        "Elétrico",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 311,
       "name": "Plusle",
       "types": [
@@ -28066,6 +30854,15 @@
           "chance": 3.0
         }
       ]
+    },
+    {
+      "id": 311,
+      "name": "æ­£çµææ",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 312,
@@ -28108,6 +30905,15 @@
       ]
     },
     {
+      "id": 312,
+      "name": "è² çµææ",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 313,
       "name": "Volbeat",
       "types": [
@@ -28148,6 +30954,15 @@
       ]
     },
     {
+      "id": 313,
+      "name": "çµè¤è«",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 314,
       "name": "Illumise",
       "types": [
@@ -28186,6 +31001,15 @@
           "chance": 1.73
         }
       ]
+    },
+    {
+      "id": 314,
+      "name": "ççè¤",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 315,
@@ -28243,6 +31067,15 @@
           "chance": 11.3
         }
       ]
+    },
+    {
+      "id": 315,
+      "name": "æ¯è·è",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 316,
@@ -28313,6 +31146,15 @@
       ]
     },
     {
+      "id": 316,
+      "name": "æº¶é£å½",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 317,
       "name": "Swalot",
       "types": [
@@ -28365,6 +31207,15 @@
           "chance": 13.6
         }
       ]
+    },
+    {
+      "id": 317,
+      "name": "åé£å½",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 318,
@@ -28438,6 +31289,15 @@
       ]
     },
     {
+      "id": 318,
+      "name": "å©çé±¼",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 319,
       "name": "Sharpedo",
       "types": [
@@ -28479,6 +31339,15 @@
           "chance": 11.3
         }
       ]
+    },
+    {
+      "id": 319,
+      "name": "å·¨çé²¨",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 320,
@@ -28563,6 +31432,15 @@
       ]
     },
     {
+      "id": 320,
+      "name": "å¼å¼é²¸",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 321,
       "name": "Wailord",
       "types": [
@@ -28615,6 +31493,15 @@
           "chance": 12.3
         }
       ]
+    },
+    {
+      "id": 321,
+      "name": "å¼é²¸ç",
+      "types": [
+        "Água",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 322,
@@ -28716,6 +31603,15 @@
       ]
     },
     {
+      "id": 322,
+      "name": "åç«é©¼",
+      "types": [
+        "Fogo",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 323,
       "name": "Camerupt",
       "types": [
@@ -28757,6 +31653,15 @@
           "chance": 5.44
         }
       ]
+    },
+    {
+      "id": 323,
+      "name": "å·ç«é©¼",
+      "types": [
+        "Fogo",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 324,
@@ -28867,6 +31772,15 @@
           "chance": 0.31
         }
       ]
+    },
+    {
+      "id": 324,
+      "name": "ç¤ç­é¾",
+      "types": [
+        "Fogo",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 325,
@@ -29077,6 +31991,15 @@
       ]
     },
     {
+      "id": 325,
+      "name": "è·³è·³çª",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 326,
       "name": "Grumpig",
       "types": [
@@ -29215,6 +32138,15 @@
       ]
     },
     {
+      "id": 326,
+      "name": "ååçª",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 327,
       "name": "Spinda",
       "types": [
@@ -29253,6 +32185,15 @@
           "chance": 1.73
         }
       ]
+    },
+    {
+      "id": 327,
+      "name": "æææ",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 328,
@@ -29365,6 +32306,15 @@
       ]
     },
     {
+      "id": 328,
+      "name": "å¤§é¢è",
+      "types": [
+        "Terra",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 329,
       "name": "Vibrava",
       "types": [
@@ -29422,6 +32372,15 @@
       ]
     },
     {
+      "id": 329,
+      "name": "è¶é³æ³¢å¹¼è«",
+      "types": [
+        "Terra",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 330,
       "name": "Flygon",
       "types": [
@@ -29477,6 +32436,15 @@
           "chance": 3.11
         }
       ]
+    },
+    {
+      "id": 330,
+      "name": "æ²æ¼ è»è",
+      "types": [
+        "Terra",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 331,
@@ -29743,6 +32711,15 @@
       ]
     },
     {
+      "id": 331,
+      "name": "åºçä»äººæ",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 332,
       "name": "Cacturne",
       "types": [
@@ -29884,6 +32861,15 @@
       ]
     },
     {
+      "id": 332,
+      "name": "æ¢¦æ­ä»äººæ",
+      "types": [
+        "Planta",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 333,
       "name": "Swablu",
       "types": [
@@ -29983,6 +32969,15 @@
       ]
     },
     {
+      "id": 333,
+      "name": "éç»µé¸",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 334,
       "name": "Altaria",
       "types": [
@@ -30040,6 +33035,15 @@
       ]
     },
     {
+      "id": 334,
+      "name": "ä¸å¤éé¸",
+      "types": [
+        "Dragão",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 335,
       "name": "Zangoose",
       "types": [
@@ -30092,6 +33096,15 @@
           "chance": 1.0
         }
       ]
+    },
+    {
+      "id": 335,
+      "name": "ç«é¼¬æ©",
+      "types": [
+        "Normal",
+        "Inseto"
+      ],
+      "maps": []
     },
     {
       "id": 336,
@@ -30174,6 +33187,15 @@
           "chance": 1.0
         }
       ]
+    },
+    {
+      "id": 336,
+      "name": "é¥­åè",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 337,
@@ -30303,6 +33325,15 @@
       ]
     },
     {
+      "id": 337,
+      "name": "æç³",
+      "types": [
+        "Pedra",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 338,
       "name": "Solrock",
       "types": [
@@ -30400,6 +33431,15 @@
           "chance": 0.56
         }
       ]
+    },
+    {
+      "id": 338,
+      "name": "å¤ªé³å²©",
+      "types": [
+        "Pedra",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 339,
@@ -30501,6 +33541,15 @@
       ]
     },
     {
+      "id": 339,
+      "name": "æ³¥æ³¥é³",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 340,
       "name": "Whiscash",
       "types": [
@@ -30584,6 +33633,15 @@
           "chance": 11.8
         }
       ]
+    },
+    {
+      "id": 340,
+      "name": "é²¶é±¼ç",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 341,
@@ -30738,6 +33796,15 @@
       ]
     },
     {
+      "id": 341,
+      "name": "é¾è¾å°åµ",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 342,
       "name": "Crawdaunt",
       "types": [
@@ -30835,6 +33902,15 @@
           "chance": 12.3
         }
       ]
+    },
+    {
+      "id": 342,
+      "name": "éè¯é¾è¾",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 343,
@@ -30992,6 +34068,15 @@
       ]
     },
     {
+      "id": 343,
+      "name": "å¤©ç§¤å¶",
+      "types": [
+        "Terra",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 344,
       "name": "Claydol",
       "types": [
@@ -31061,6 +34146,15 @@
           "chance": 13.6
         }
       ]
+    },
+    {
+      "id": 344,
+      "name": "å¿µååå¶",
+      "types": [
+        "Terra",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 345,
@@ -31148,6 +34242,15 @@
       ]
     },
     {
+      "id": 345,
+      "name": "è§¦æç¾å",
+      "types": [
+        "Pedra",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 346,
       "name": "Cradily",
       "types": [
@@ -31189,6 +34292,15 @@
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": 346,
+      "name": "æç¯®ç¾å",
+      "types": [
+        "Pedra",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 347,
@@ -31290,6 +34402,15 @@
       ]
     },
     {
+      "id": 347,
+      "name": "å¤ªå¤ç¾½è«",
+      "types": [
+        "Pedra",
+        "Inseto"
+      ],
+      "maps": []
+    },
+    {
       "id": 348,
       "name": "Armaldo",
       "types": [
@@ -31361,6 +34482,15 @@
       ]
     },
     {
+      "id": 348,
+      "name": "å¤ªå¤çç²",
+      "types": [
+        "Pedra",
+        "Inseto"
+      ],
+      "maps": []
+    },
+    {
       "id": 349,
       "name": "Feebas",
       "types": [
@@ -31401,6 +34531,15 @@
       ]
     },
     {
+      "id": 349,
+      "name": "ä¸ä¸é±¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 350,
       "name": "Milotic",
       "types": [
@@ -31439,6 +34578,15 @@
           "chance": 2.0
         }
       ]
+    },
+    {
+      "id": 350,
+      "name": "ç¾çº³æ¯",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 351,
@@ -31479,6 +34627,15 @@
           "chance": 1.36
         }
       ]
+    },
+    {
+      "id": 351,
+      "name": "é£æµ®æ³¡æ³¡",
+      "types": [
+        "Normal",
+        "Fogo"
+      ],
+      "maps": []
     },
     {
       "id": 352,
@@ -31519,6 +34676,15 @@
           "chance": 6.4
         }
       ]
+    },
+    {
+      "id": 352,
+      "name": "åéé¾",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 353,
@@ -31659,6 +34825,15 @@
       ]
     },
     {
+      "id": 353,
+      "name": "æ¨å½±å¨å¨",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 354,
       "name": "Banette",
       "types": [
@@ -31725,6 +34900,15 @@
           "chance": 4.88
         }
       ]
+    },
+    {
+      "id": 354,
+      "name": "è¯åå¨å¨",
+      "types": [
+        "Fantasma",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 355,
@@ -31823,6 +35007,15 @@
       ]
     },
     {
+      "id": 355,
+      "name": "å¤å·¡çµ",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 356,
       "name": "Dusclops",
       "types": [
@@ -31891,6 +35084,15 @@
       ]
     },
     {
+      "id": 356,
+      "name": "å½·å¾¨å¤çµ",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 357,
       "name": "Tropius",
       "types": [
@@ -31946,6 +35148,15 @@
           "chance": 1.0
         }
       ]
+    },
+    {
+      "id": 357,
+      "name": "ç­å¸¦é¾",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 358,
@@ -32072,6 +35283,15 @@
       ]
     },
     {
+      "id": 358,
+      "name": "é£éé",
+      "types": [
+        "Psíquico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 359,
       "name": "Absol",
       "types": [
@@ -32196,6 +35416,15 @@
       ]
     },
     {
+      "id": 359,
+      "name": "é¿åæ¢­é²",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 360,
       "name": "Wynaut",
       "types": [
@@ -32290,6 +35519,15 @@
           "chance": 0.37
         }
       ]
+    },
+    {
+      "id": 360,
+      "name": "å°æç¶",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 361,
@@ -32430,6 +35668,15 @@
       ]
     },
     {
+      "id": 361,
+      "name": "éªç«¥å­",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 362,
       "name": "Glalie",
       "types": [
@@ -32496,6 +35743,15 @@
           "chance": 4.28
         }
       ]
+    },
+    {
+      "id": 362,
+      "name": "å°é¬¼æ¤",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 363,
@@ -32681,6 +35937,15 @@
       ]
     },
     {
+      "id": 363,
+      "name": "æµ·è±¹ç",
+      "types": [
+        "Gelo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 364,
       "name": "Sealeo",
       "types": [
@@ -32766,6 +36031,15 @@
       ]
     },
     {
+      "id": 364,
+      "name": "æµ·é­ç®",
+      "types": [
+        "Gelo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 365,
       "name": "Walrein",
       "types": [
@@ -32835,6 +36109,15 @@
           "chance": 14.4
         }
       ]
+    },
+    {
+      "id": 365,
+      "name": "å¸çæµ·ç®",
+      "types": [
+        "Gelo",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 366,
@@ -32947,6 +36230,15 @@
       ]
     },
     {
+      "id": 366,
+      "name": "çç è´",
+      "types": [
+        "Água",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 367,
       "name": "Huntail",
       "types": [
@@ -33043,6 +36335,15 @@
       ]
     },
     {
+      "id": 367,
+      "name": "çæé±¼",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 368,
       "name": "Gorebyss",
       "types": [
@@ -33137,6 +36438,15 @@
           "chance": 4.44
         }
       ]
+    },
+    {
+      "id": 368,
+      "name": "æ¨±è±é±¼",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 369,
@@ -33250,6 +36560,15 @@
           "chance": 0.38
         }
       ]
+    },
+    {
+      "id": 369,
+      "name": "å¤ç©ºæ£é±¼",
+      "types": [
+        "Água",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 370,
@@ -33376,6 +36695,15 @@
       ]
     },
     {
+      "id": 370,
+      "name": "ç±å¿é±¼",
+      "types": [
+        "Água",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 371,
       "name": "Bagon",
       "types": [
@@ -33444,6 +36772,15 @@
       ]
     },
     {
+      "id": 371,
+      "name": "å®è´é¾",
+      "types": [
+        "Dragão",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 372,
       "name": "Shelgon",
       "types": [
@@ -33498,6 +36835,15 @@
       ]
     },
     {
+      "id": 372,
+      "name": "ç²å£³é¾",
+      "types": [
+        "Dragão",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 373,
       "name": "Salamence",
       "types": [
@@ -33553,6 +36899,15 @@
           "chance": 0.63
         }
       ]
+    },
+    {
+      "id": 373,
+      "name": "æ´é£é¾",
+      "types": [
+        "Dragão",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 374,
@@ -33724,6 +37079,15 @@
       ]
     },
     {
+      "id": 374,
+      "name": "éåé",
+      "types": [
+        "Aço",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 375,
       "name": "Metang",
       "types": [
@@ -33851,6 +37215,15 @@
       ]
     },
     {
+      "id": 375,
+      "name": "éå±æª",
+      "types": [
+        "Aço",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 376,
       "name": "Metagross",
       "types": [
@@ -33894,6 +37267,23 @@
       ]
     },
     {
+      "id": 376,
+      "name": "å·¨éæª",
+      "types": [
+        "Aço",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 377,
+      "name": "Regirock",
+      "types": [
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 377,
       "name": "Regirock",
       "types": [
@@ -33911,9 +37301,10 @@
     },
     {
       "id": 377,
-      "name": "Regirock",
+      "name": "é·åæ´å",
       "types": [
-        "Pedra"
+        "Pedra",
+        "Elétrico"
       ],
       "maps": []
     },
@@ -33942,6 +37333,23 @@
       "maps": []
     },
     {
+      "id": 378,
+      "name": "é·åè¾æ¯",
+      "types": [
+        "Gelo",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 379,
+      "name": "Registeel",
+      "types": [
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 379,
       "name": "Registeel",
       "types": [
@@ -33959,9 +37367,10 @@
     },
     {
       "id": 379,
-      "name": "Registeel",
+      "name": "é·åæ¯å¥é²",
       "types": [
-        "Aço"
+        "Aço",
+        "Elétrico"
       ],
       "maps": []
     },
@@ -33986,6 +37395,15 @@
     {
       "id": 380,
       "name": "Latias",
+      "types": [
+        "Dragão",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 380,
+      "name": "æå¸äºæ¯",
       "types": [
         "Dragão",
         "Psíquico"
@@ -34020,6 +37438,23 @@
       "maps": []
     },
     {
+      "id": 381,
+      "name": "æå¸æ¬§æ¯",
+      "types": [
+        "Dragão",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 382,
+      "name": "Kyogre",
+      "types": [
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 382,
       "name": "Kyogre",
       "types": [
@@ -34037,9 +37472,10 @@
     },
     {
       "id": 382,
-      "name": "Kyogre",
+      "name": "çæ¬§å¡",
       "types": [
-        "Água"
+        "Água",
+        "Pedra"
       ],
       "maps": []
     },
@@ -34064,6 +37500,15 @@
       "name": "Groudon",
       "types": [
         "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 383,
+      "name": "åºæå¤",
+      "types": [
+        "Terra",
+        "Pedra"
       ],
       "maps": []
     },
@@ -34088,6 +37533,15 @@
     {
       "id": 384,
       "name": "Rayquaza",
+      "types": [
+        "Dragão",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 384,
+      "name": "çç©ºå",
       "types": [
         "Dragão",
         "Voador"
@@ -34122,9 +37576,10 @@
       "maps": []
     },
     {
-      "id": 386,
-      "name": "Deoxys Normal",
+      "id": 385,
+      "name": "åºæç¥",
       "types": [
+        "Aço",
         "Psíquico"
       ],
       "maps": []
@@ -34142,6 +37597,23 @@
       "name": "Deoxys Normal",
       "types": [
         "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 386,
+      "name": "Deoxys Normal",
+      "types": [
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 386,
+      "name": "ä»£æ¬§å¥å¸æ¯",
+      "types": [
+        "Psíquico",
+        "Normal"
       ],
       "maps": []
     },
@@ -34284,6 +37756,15 @@
       ]
     },
     {
+      "id": 387,
+      "name": "èèé¾",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 388,
       "name": "Grotle",
       "types": [
@@ -34338,6 +37819,15 @@
       ]
     },
     {
+      "id": 388,
+      "name": "æ æé¾",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 389,
       "name": "Torterra",
       "types": [
@@ -34379,6 +37869,15 @@
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": 389,
+      "name": "åå°é¾",
+      "types": [
+        "Planta",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 390,
@@ -34631,6 +38130,15 @@
       ]
     },
     {
+      "id": 390,
+      "name": "å°ç«ç°ç´",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 391,
       "name": "Monferno",
       "types": [
@@ -34716,6 +38224,15 @@
       ]
     },
     {
+      "id": 391,
+      "name": "çç«ç´",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 392,
       "name": "Infernape",
       "types": [
@@ -34757,6 +38274,15 @@
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": 392,
+      "name": "çç°ç´",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 393,
@@ -34827,6 +38353,15 @@
       ]
     },
     {
+      "id": 393,
+      "name": "æ³¢å æ¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 394,
       "name": "Prinplup",
       "types": [
@@ -34881,6 +38416,15 @@
       ]
     },
     {
+      "id": 394,
+      "name": "æ³¢çå­",
+      "types": [
+        "Água",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 395,
       "name": "Empoleon",
       "types": [
@@ -34936,6 +38480,15 @@
           "chance": 2.14
         }
       ]
+    },
+    {
+      "id": 395,
+      "name": "å¸çæ¿æ³¢",
+      "types": [
+        "Água",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 396,
@@ -35023,6 +38576,15 @@
       ]
     },
     {
+      "id": 396,
+      "name": "å§åå¿",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 397,
       "name": "Staravia",
       "types": [
@@ -35080,6 +38642,15 @@
       ]
     },
     {
+      "id": 397,
+      "name": "å§åé¸",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 398,
       "name": "Staraptor",
       "types": [
@@ -35135,6 +38706,15 @@
           "chance": 12.5
         }
       ]
+    },
+    {
+      "id": 398,
+      "name": "å§åé¹°",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 399,
@@ -35205,6 +38785,15 @@
       ]
     },
     {
+      "id": 399,
+      "name": "å¤§çç¸",
+      "types": [
+        "Normal",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 400,
       "name": "Bibarel",
       "types": [
@@ -35262,6 +38851,15 @@
       ]
     },
     {
+      "id": 400,
+      "name": "å¤§å°¾ç¸",
+      "types": [
+        "Normal",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 401,
       "name": "Kricketot",
       "types": [
@@ -35400,6 +38998,15 @@
       ]
     },
     {
+      "id": 401,
+      "name": "åæ³å¸",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 402,
       "name": "Kricketune",
       "types": [
@@ -35536,6 +39143,15 @@
           "chance": 6.96
         }
       ]
+    },
+    {
+      "id": 402,
+      "name": "é³ç®±è",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 403,
@@ -35620,6 +39236,15 @@
       ]
     },
     {
+      "id": 403,
+      "name": "å°ç«æª",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 404,
       "name": "Luxio",
       "types": [
@@ -35688,6 +39313,15 @@
       ]
     },
     {
+      "id": 404,
+      "name": "ååç«",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 405,
       "name": "Luxray",
       "types": [
@@ -35740,6 +39374,15 @@
           "chance": 14.8
         }
       ]
+    },
+    {
+      "id": 405,
+      "name": "ä¼¦ç´ç«",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 406,
@@ -35911,6 +39554,15 @@
       ]
     },
     {
+      "id": 406,
+      "name": "å«ç¾è",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 407,
       "name": "Roserade",
       "types": [
@@ -36022,6 +39674,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 407,
+      "name": "ç½ä¸é·æµ",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 408,
@@ -36302,6 +39963,15 @@
       ]
     },
     {
+      "id": 408,
+      "name": "å¤´çé¾",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 409,
       "name": "Rampardos",
       "types": [
@@ -36466,6 +40136,15 @@
           "chance": 1.58
         }
       ]
+    },
+    {
+      "id": 409,
+      "name": "ææ§é¾",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 410,
@@ -36749,6 +40428,15 @@
       ]
     },
     {
+      "id": 410,
+      "name": "ç¾ç²é¾",
+      "types": [
+        "Pedra",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 411,
       "name": "Bastiodon",
       "types": [
@@ -36860,6 +40548,15 @@
           "chance": 1.25
         }
       ]
+    },
+    {
+      "id": 411,
+      "name": "æ¤åé¾",
+      "types": [
+        "Pedra",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 412,
@@ -37014,6 +40711,15 @@
       ]
     },
     {
+      "id": 412,
+      "name": "ç»èå¿",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 413,
       "name": "Wormadam Plant",
       "types": [
@@ -37099,6 +40805,15 @@
       ]
     },
     {
+      "id": 413,
+      "name": "ç»èè´µå¦",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 414,
       "name": "Mothim",
       "types": [
@@ -37182,6 +40897,15 @@
           "chance": 10.2
         }
       ]
+    },
+    {
+      "id": 414,
+      "name": "ç»å£«è¾",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 415,
@@ -37409,6 +41133,15 @@
       ]
     },
     {
+      "id": 415,
+      "name": "ä¸èè",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 416,
       "name": "Vespiquen",
       "types": [
@@ -37522,6 +41255,15 @@
       ]
     },
     {
+      "id": 416,
+      "name": "èå¥³ç",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 417,
       "name": "Pachirisu",
       "types": [
@@ -37560,6 +41302,15 @@
           "chance": 0.46
         }
       ]
+    },
+    {
+      "id": 417,
+      "name": "å¸å¥å©å¹",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 418,
@@ -37630,6 +41381,15 @@
       ]
     },
     {
+      "id": 418,
+      "name": "æ³³åé¼¬",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 419,
       "name": "Floatzel",
       "types": [
@@ -37682,6 +41442,15 @@
           "chance": 16.1
         }
       ]
+    },
+    {
+      "id": 419,
+      "name": "æµ®æ½é¼¬",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 420,
@@ -37822,6 +41591,15 @@
       ]
     },
     {
+      "id": 420,
+      "name": "æ¨±è±å®",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 421,
       "name": "Cherrim",
       "types": [
@@ -37918,6 +41696,15 @@
       ]
     },
     {
+      "id": 421,
+      "name": "æ¨±è±å¿",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 422,
       "name": "Shellos",
       "types": [
@@ -37986,6 +41773,15 @@
       ]
     },
     {
+      "id": 422,
+      "name": "æ å£³æµ·å",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 423,
       "name": "Gastrodon",
       "types": [
@@ -38041,6 +41837,15 @@
           "chance": 16.1
         }
       ]
+    },
+    {
+      "id": 423,
+      "name": "æµ·åå½",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 424,
@@ -38125,6 +41930,15 @@
       ]
     },
     {
+      "id": 424,
+      "name": "åå°¾æªæ",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 425,
       "name": "Drifloon",
       "types": [
@@ -38238,6 +42052,15 @@
       ]
     },
     {
+      "id": 425,
+      "name": "é£é£ç",
+      "types": [
+        "Fantasma",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 426,
       "name": "Drifblim",
       "types": [
@@ -38295,6 +42118,15 @@
       ]
     },
     {
+      "id": 426,
+      "name": "éé£ç",
+      "types": [
+        "Fantasma",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 427,
       "name": "Buneary",
       "types": [
@@ -38349,6 +42181,15 @@
       ]
     },
     {
+      "id": 427,
+      "name": "å·å·è³",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 428,
       "name": "Lopunny",
       "types": [
@@ -38401,6 +42242,15 @@
           "chance": 17.2
         }
       ]
+    },
+    {
+      "id": 428,
+      "name": "é¿è³å",
+      "types": [
+        "Normal",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 429,
@@ -38441,6 +42291,15 @@
           "chance": 2.67
         }
       ]
+    },
+    {
+      "id": 429,
+      "name": "æ¢¦å¦é­",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 430,
@@ -38484,6 +42343,15 @@
           "chance": 2.56
         }
       ]
+    },
+    {
+      "id": 430,
+      "name": "ä¹é¸¦å¤´å¤´",
+      "types": [
+        "Sombrio",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 431,
@@ -38582,6 +42450,15 @@
       ]
     },
     {
+      "id": 431,
+      "name": "é­ååµ",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 432,
       "name": "Purugly",
       "types": [
@@ -38664,6 +42541,15 @@
       ]
     },
     {
+      "id": 432,
+      "name": "ä¸æ½åµ",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 433,
       "name": "Chingling",
       "types": [
@@ -38702,6 +42588,15 @@
           "chance": 18.5
         }
       ]
+    },
+    {
+      "id": 433,
+      "name": "ééå",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 434,
@@ -38971,6 +42866,15 @@
       ]
     },
     {
+      "id": 434,
+      "name": "è­é¼¬å",
+      "types": [
+        "Veneno",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 435,
       "name": "Skuntank",
       "types": [
@@ -39124,6 +43028,15 @@
           "chance": 12.5
         }
       ]
+    },
+    {
+      "id": 435,
+      "name": "å¦åè­é¼¬",
+      "types": [
+        "Veneno",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 436,
@@ -39295,6 +43208,15 @@
       ]
     },
     {
+      "id": 436,
+      "name": "ééæª",
+      "types": [
+        "Aço",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 437,
       "name": "Bronzong",
       "types": [
@@ -39420,6 +43342,15 @@
           "chance": 10.2
         }
       ]
+    },
+    {
+      "id": 437,
+      "name": "ééé",
+      "types": [
+        "Aço",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 438,
@@ -39784,6 +43715,15 @@
       ]
     },
     {
+      "id": 438,
+      "name": "çææª",
+      "types": [
+        "Pedra",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 439,
       "name": "Mime Jr",
       "types": [
@@ -39827,6 +43767,15 @@
       ]
     },
     {
+      "id": 439,
+      "name": "é­å°¼å°¼",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 440,
       "name": "Happiny",
       "types": [
@@ -39865,6 +43814,15 @@
           "chance": 0.46
         }
       ]
+    },
+    {
+      "id": 440,
+      "name": "å°ç¦è",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 441,
@@ -40008,6 +43966,15 @@
       ]
     },
     {
+      "id": 441,
+      "name": "èåªé¸",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 442,
       "name": "Spiritomb",
       "types": [
@@ -40077,6 +44044,15 @@
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": 442,
+      "name": "è±å²©æª",
+      "types": [
+        "Fantasma",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 443,
@@ -40290,6 +44266,15 @@
       ]
     },
     {
+      "id": 443,
+      "name": "åéé²¨",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 444,
       "name": "Gabite",
       "types": [
@@ -40417,6 +44402,15 @@
       ]
     },
     {
+      "id": 444,
+      "name": "å°çéé²¨",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 445,
       "name": "Garchomp",
       "types": [
@@ -40474,6 +44468,15 @@
       ]
     },
     {
+      "id": 445,
+      "name": "çå¬éé²¨",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 446,
       "name": "Munchlax",
       "types": [
@@ -40512,6 +44515,15 @@
           "chance": 0.46
         }
       ]
+    },
+    {
+      "id": 446,
+      "name": "å°å¡æ¯å½",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 447,
@@ -40610,6 +44622,15 @@
       ]
     },
     {
+      "id": 447,
+      "name": "å©æ¬§è·¯",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 448,
       "name": "Lucario",
       "types": [
@@ -40651,6 +44672,15 @@
           "chance": 0.57
         }
       ]
+    },
+    {
+      "id": 448,
+      "name": "è·¯å¡å©æ¬§",
+      "types": [
+        "Lutador",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 449,
@@ -40889,6 +44919,15 @@
       ]
     },
     {
+      "id": 449,
+      "name": "æ²æ²³é©¬",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 450,
       "name": "Hippowdon",
       "types": [
@@ -40983,6 +45022,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 450,
+      "name": "æ²³é©¬å½",
+      "types": [
+        "Terra",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 451,
@@ -41182,6 +45230,15 @@
       ]
     },
     {
+      "id": 451,
+      "name": "é³å°¾è",
+      "types": [
+        "Veneno",
+        "Inseto"
+      ],
+      "maps": []
+    },
+    {
       "id": 452,
       "name": "Drapion",
       "types": [
@@ -41265,6 +45322,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 452,
+      "name": "é¾çè",
+      "types": [
+        "Veneno",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 453,
@@ -41548,6 +45614,15 @@
       ]
     },
     {
+      "id": 453,
+      "name": "ä¸è¯è",
+      "types": [
+        "Veneno",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 454,
       "name": "Toxicroak",
       "types": [
@@ -41647,6 +45722,15 @@
       ]
     },
     {
+      "id": 454,
+      "name": "æ¯éª·è",
+      "types": [
+        "Veneno",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 455,
       "name": "Carnivine",
       "types": [
@@ -41729,6 +45813,15 @@
       ]
     },
     {
+      "id": 455,
+      "name": "å°çç¬¼",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 456,
       "name": "Finneon",
       "types": [
@@ -41797,6 +45890,15 @@
       ]
     },
     {
+      "id": 456,
+      "name": "è§åé±¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 457,
       "name": "Lumineon",
       "types": [
@@ -41849,6 +45951,15 @@
           "chance": 16.1
         }
       ]
+    },
+    {
+      "id": 457,
+      "name": "éè¹é±¼",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 458,
@@ -41934,6 +46045,15 @@
           "chance": 6.67
         }
       ]
+    },
+    {
+      "id": 458,
+      "name": "å°çé£é±¼",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 459,
@@ -42035,6 +46155,15 @@
       ]
     },
     {
+      "id": 459,
+      "name": "éªç¬ æª",
+      "types": [
+        "Planta",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 460,
       "name": "Abomasnow",
       "types": [
@@ -42120,6 +46249,15 @@
       ]
     },
     {
+      "id": 460,
+      "name": "æ´éªç",
+      "types": [
+        "Planta",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 461,
       "name": "Weavile",
       "types": [
@@ -42175,6 +46313,15 @@
           "chance": 8.0
         }
       ]
+    },
+    {
+      "id": 461,
+      "name": "ççæ",
+      "types": [
+        "Sombrio",
+        "Gelo"
+      ],
+      "maps": []
     },
     {
       "id": 462,
@@ -42248,6 +46395,15 @@
       ]
     },
     {
+      "id": 462,
+      "name": "èªçç£æª",
+      "types": [
+        "Elétrico",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 463,
       "name": "Lickilicky",
       "types": [
@@ -42286,6 +46442,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 463,
+      "name": "å¤§èè",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 464,
@@ -42373,6 +46538,15 @@
       ]
     },
     {
+      "id": 464,
+      "name": "è¶ç²çç",
+      "types": [
+        "Terra",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 465,
       "name": "Tangrowth",
       "types": [
@@ -42413,6 +46587,15 @@
       ]
     },
     {
+      "id": 465,
+      "name": "å·¨èè¤",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 466,
       "name": "Electivire",
       "types": [
@@ -42451,6 +46634,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 466,
+      "name": "çµå»é­å½",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 467,
@@ -42605,6 +46797,15 @@
       ]
     },
     {
+      "id": 467,
+      "name": "é¸­å´çå½",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 468,
       "name": "Togekiss",
       "types": [
@@ -42646,6 +46847,15 @@
           "chance": 2.67
         }
       ]
+    },
+    {
+      "id": 468,
+      "name": "æ³¢ååºæ¯",
+      "types": [
+        "Fada",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 469,
@@ -42761,6 +46971,15 @@
       ]
     },
     {
+      "id": 469,
+      "name": "è¿å¤å·¨è",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 470,
       "name": "Leafeon",
       "types": [
@@ -42815,6 +47034,15 @@
       ]
     },
     {
+      "id": 470,
+      "name": "å¶ä¼å¸",
+      "types": [
+        "Planta",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 471,
       "name": "Glaceon",
       "types": [
@@ -42867,6 +47095,15 @@
           "chance": 1.36
         }
       ]
+    },
+    {
+      "id": 471,
+      "name": "å°ä¼å¸",
+      "types": [
+        "Gelo",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 472,
@@ -42938,6 +47175,15 @@
           "chance": 5.71
         }
       ]
+    },
+    {
+      "id": 472,
+      "name": "å¤©èç",
+      "types": [
+        "Terra",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 473,
@@ -43025,6 +47271,15 @@
       ]
     },
     {
+      "id": 473,
+      "name": "è±¡ççª",
+      "types": [
+        "Gelo",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 474,
       "name": "Porygon Z",
       "types": [
@@ -43063,6 +47318,15 @@
           "chance": 0.46
         }
       ]
+    },
+    {
+      "id": 474,
+      "name": "å¤è¾¹å½ä¹å",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 475,
@@ -43106,6 +47370,15 @@
           "chance": 5.71
         }
       ]
+    },
+    {
+      "id": 475,
+      "name": "è¾è·¯é·æµ",
+      "types": [
+        "Psíquico",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 476,
@@ -43235,6 +47508,15 @@
       ]
     },
     {
+      "id": 476,
+      "name": "å¤§æåé¼»",
+      "types": [
+        "Pedra",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 477,
       "name": "Dusknoir",
       "types": [
@@ -43301,6 +47583,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 477,
+      "name": "é»å¤é­çµ",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 478,
@@ -43374,6 +47665,15 @@
       ]
     },
     {
+      "id": 478,
+      "name": "éªå¦å¥³",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 479,
       "name": "Rotom",
       "types": [
@@ -43417,6 +47717,23 @@
       ]
     },
     {
+      "id": 479,
+      "name": "æ´æå§",
+      "types": [
+        "Elétrico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 480,
+      "name": "Uxie",
+      "types": [
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 480,
       "name": "Uxie",
       "types": [
@@ -43434,9 +47751,10 @@
     },
     {
       "id": 480,
-      "name": "Uxie",
+      "name": "ç±åå¸",
       "types": [
-        "Psíquico"
+        "Psíquico",
+        "Normal"
       ],
       "maps": []
     },
@@ -43465,6 +47783,23 @@
       "maps": []
     },
     {
+      "id": 481,
+      "name": "è¾å§å©å¤",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 482,
+      "name": "Azelf",
+      "types": [
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 482,
       "name": "Azelf",
       "types": [
@@ -43482,9 +47817,10 @@
     },
     {
       "id": 482,
-      "name": "Azelf",
+      "name": "äºåè¯ºå§",
       "types": [
-        "Psíquico"
+        "Psíquico",
+        "Normal"
       ],
       "maps": []
     },
@@ -43509,6 +47845,15 @@
     {
       "id": 483,
       "name": "Dialga",
+      "types": [
+        "Aço",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
+      "id": 483,
+      "name": "å¸çå¢å¡",
       "types": [
         "Aço",
         "Dragão"
@@ -43543,6 +47888,24 @@
       "maps": []
     },
     {
+      "id": 484,
+      "name": "å¸è·¯å¥äº",
+      "types": [
+        "Água",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
+      "id": 485,
+      "name": "Heatran",
+      "types": [
+        "Fogo",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 485,
       "name": "Heatran",
       "types": [
@@ -43562,7 +47925,7 @@
     },
     {
       "id": 485,
-      "name": "Heatran",
+      "name": "å¸­å¤èæ©",
       "types": [
         "Fogo",
         "Aço"
@@ -43594,6 +47957,24 @@
       "maps": []
     },
     {
+      "id": 486,
+      "name": "é·åå¥å¡æ¯",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 487,
+      "name": "Giratina Altered",
+      "types": [
+        "Fantasma",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 487,
       "name": "Giratina Altered",
       "types": [
@@ -43613,7 +47994,7 @@
     },
     {
       "id": 487,
-      "name": "Giratina Altered",
+      "name": "éªæå¸çº³",
       "types": [
         "Fantasma",
         "Dragão"
@@ -43645,6 +48026,23 @@
       "maps": []
     },
     {
+      "id": 488,
+      "name": "åé·è²å©äº",
+      "types": [
+        "Psíquico",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 489,
+      "name": "Phione",
+      "types": [
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 489,
       "name": "Phione",
       "types": [
@@ -43662,9 +48060,10 @@
     },
     {
       "id": 489,
-      "name": "Phione",
+      "name": "éæ¬§çº³",
       "types": [
-        "Água"
+        "Água",
+        "Fada"
       ],
       "maps": []
     },
@@ -43693,6 +48092,23 @@
       "maps": []
     },
     {
+      "id": 490,
+      "name": "ççº³é",
+      "types": [
+        "Água",
+        "Inseto"
+      ],
+      "maps": []
+    },
+    {
+      "id": 491,
+      "name": "Darkrai",
+      "types": [
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 491,
       "name": "Darkrai",
       "types": [
@@ -43710,9 +48126,10 @@
     },
     {
       "id": 491,
-      "name": "Darkrai",
+      "name": "è¾¾åè±ä¼",
       "types": [
-        "Sombrio"
+        "Sombrio",
+        "Normal"
       ],
       "maps": []
     },
@@ -43741,9 +48158,10 @@
       "maps": []
     },
     {
-      "id": 493,
-      "name": "Arceus",
+      "id": 492,
+      "name": "è°¢ç±³",
       "types": [
+        "Planta",
         "Normal"
       ],
       "maps": []
@@ -43761,6 +48179,23 @@
       "name": "Arceus",
       "types": [
         "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 493,
+      "name": "Arceus",
+      "types": [
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 493,
+      "name": "é¿å°å®æ¯",
+      "types": [
+        "Normal",
+        "Psíquico"
       ],
       "maps": []
     },
@@ -43785,6 +48220,15 @@
     {
       "id": 494,
       "name": "Victini",
+      "types": [
+        "Psíquico",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 494,
+      "name": "æ¯åæå°¼",
       "types": [
         "Psíquico",
         "Fogo"
@@ -43860,6 +48304,15 @@
       ]
     },
     {
+      "id": 495,
+      "name": "è¤è¤è",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 496,
       "name": "Servine",
       "types": [
@@ -43914,6 +48367,15 @@
       ]
     },
     {
+      "id": 496,
+      "name": "éè¤è",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 497,
       "name": "Serperior",
       "types": [
@@ -43954,6 +48416,15 @@
       ]
     },
     {
+      "id": 497,
+      "name": "åä¸»è",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 498,
       "name": "Tepig",
       "types": [
@@ -44090,6 +48561,15 @@
           "chance": 0.19
         }
       ]
+    },
+    {
+      "id": 498,
+      "name": "ææçª",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 499,
@@ -44233,6 +48713,15 @@
       ]
     },
     {
+      "id": 499,
+      "name": "çççª",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 500,
       "name": "Emboar",
       "types": [
@@ -44330,6 +48819,15 @@
           "chance": 1.5
         }
       ]
+    },
+    {
+      "id": 500,
+      "name": "çæ­¦ç",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 501,
@@ -44400,6 +48898,15 @@
       ]
     },
     {
+      "id": 501,
+      "name": "æ°´æ°´ç­",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 502,
       "name": "Dewott",
       "types": [
@@ -44454,6 +48961,15 @@
       ]
     },
     {
+      "id": 502,
+      "name": "ååä¸¸",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 503,
       "name": "Samurott",
       "types": [
@@ -44506,6 +49022,15 @@
           "chance": 1.58
         }
       ]
+    },
+    {
+      "id": 503,
+      "name": "å¤§åé¬¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 504,
@@ -44604,6 +49129,15 @@
       ]
     },
     {
+      "id": 504,
+      "name": "æ¢æ¢é¼",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 505,
       "name": "Watchog",
       "types": [
@@ -44642,6 +49176,15 @@
           "chance": 5.13
         }
       ]
+    },
+    {
+      "id": 505,
+      "name": "æ­¥å¨é¼",
+      "types": [
+        "Normal",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 506,
@@ -44726,6 +49269,15 @@
       ]
     },
     {
+      "id": 506,
+      "name": "å°çº¦å",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 507,
       "name": "Herdier",
       "types": [
@@ -44780,6 +49332,15 @@
       ]
     },
     {
+      "id": 507,
+      "name": "åçº¦å",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 508,
       "name": "Stoutland",
       "types": [
@@ -44818,6 +49379,15 @@
           "chance": 10.9
         }
       ]
+    },
+    {
+      "id": 508,
+      "name": "é¿æ¯ç",
+      "types": [
+        "Normal",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 509,
@@ -44902,6 +49472,15 @@
       ]
     },
     {
+      "id": 509,
+      "name": "ææç«",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 510,
       "name": "Liepard",
       "types": [
@@ -44968,6 +49547,15 @@
           "chance": 1.2
         }
       ]
+    },
+    {
+      "id": 510,
+      "name": "é·è±¹",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 511,
@@ -45080,6 +49668,15 @@
       ]
     },
     {
+      "id": 511,
+      "name": "è±æ¤°ç´",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 512,
       "name": "Simisage",
       "types": [
@@ -45176,6 +49773,15 @@
       ]
     },
     {
+      "id": 512,
+      "name": "è±æ¤°ç¿",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 513,
       "name": "Pansear",
       "types": [
@@ -45216,6 +49822,15 @@
       ]
     },
     {
+      "id": 513,
+      "name": "çé¦ç´",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 514,
       "name": "Simisear",
       "types": [
@@ -45254,6 +49869,15 @@
           "chance": 6.15
         }
       ]
+    },
+    {
+      "id": 514,
+      "name": "çé¦ç¿",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 515,
@@ -45352,6 +49976,15 @@
       ]
     },
     {
+      "id": 515,
+      "name": "å·æ°´ç´",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 516,
       "name": "Simipour",
       "types": [
@@ -45390,6 +50023,15 @@
           "chance": 2.37
         }
       ]
+    },
+    {
+      "id": 516,
+      "name": "å·æ°´ç¿",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 517,
@@ -45502,6 +50144,15 @@
       ]
     },
     {
+      "id": 517,
+      "name": "é£æ¢¦æ¢¦",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 518,
       "name": "Musharna",
       "types": [
@@ -45596,6 +50247,15 @@
           "chance": 11.7
         }
       ]
+    },
+    {
+      "id": 518,
+      "name": "æ¢¦æ¢¦è",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 519,
@@ -45837,6 +50497,15 @@
       ]
     },
     {
+      "id": 519,
+      "name": "è±è±é¸½",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 520,
       "name": "Tranquill",
       "types": [
@@ -45936,6 +50605,15 @@
       ]
     },
     {
+      "id": 520,
+      "name": "ååé¸½",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 521,
       "name": "Unfezant",
       "types": [
@@ -46005,6 +50683,15 @@
           "chance": 10.7
         }
       ]
+    },
+    {
+      "id": 521,
+      "name": "é«å²éé¸¡",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 522,
@@ -46173,6 +50860,15 @@
       ]
     },
     {
+      "id": 522,
+      "name": "ææé©¬",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 523,
       "name": "Zebstrika",
       "types": [
@@ -46295,6 +50991,15 @@
           "chance": 10.6
         }
       ]
+    },
+    {
+      "id": 523,
+      "name": "é·çµæé©¬",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 524,
@@ -46449,6 +51154,15 @@
       ]
     },
     {
+      "id": 524,
+      "name": "ç³ä¸¸å­",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 525,
       "name": "Boldore",
       "types": [
@@ -46573,6 +51287,15 @@
       ]
     },
     {
+      "id": 525,
+      "name": "å°å¹å²©",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 526,
       "name": "Gigalith",
       "types": [
@@ -46681,6 +51404,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 526,
+      "name": "åºå²©æª",
+      "types": [
+        "Pedra",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 527,
@@ -46880,6 +51612,15 @@
       ]
     },
     {
+      "id": 527,
+      "name": "æ»æ»èè",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 528,
       "name": "Swoobat",
       "types": [
@@ -46977,6 +51718,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 528,
+      "name": "å¿èè",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 529,
@@ -47131,6 +51881,15 @@
       ]
     },
     {
+      "id": 529,
+      "name": "èºéå°é¼",
+      "types": [
+        "Terra",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 530,
       "name": "Excadrill",
       "types": [
@@ -47258,6 +52017,15 @@
       ]
     },
     {
+      "id": 530,
+      "name": "é¾å¤´å°é¼",
+      "types": [
+        "Terra",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 531,
       "name": "Audino",
       "types": [
@@ -47352,6 +52120,15 @@
           "chance": 5.16
         }
       ]
+    },
+    {
+      "id": 531,
+      "name": "å·®ä¸å¤å¨å¨",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 532,
@@ -47464,6 +52241,15 @@
       ]
     },
     {
+      "id": 532,
+      "name": "æ¬è¿å°å",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 533,
       "name": "Gurdurr",
       "types": [
@@ -47532,6 +52318,15 @@
       ]
     },
     {
+      "id": 533,
+      "name": "ééª¨åäºº",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 534,
       "name": "Conkeldurr",
       "types": [
@@ -47598,6 +52393,15 @@
           "chance": 10.6
         }
       ]
+    },
+    {
+      "id": 534,
+      "name": "ä¿®å»ºèå",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 535,
@@ -47710,6 +52514,15 @@
       ]
     },
     {
+      "id": 535,
+      "name": "åèèª",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 536,
       "name": "Palpitoad",
       "types": [
@@ -47767,6 +52580,15 @@
       ]
     },
     {
+      "id": 536,
+      "name": "èè¾è",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 537,
       "name": "Seismitoad",
       "types": [
@@ -47822,6 +52644,15 @@
           "chance": 5.3
         }
       ]
+    },
+    {
+      "id": 537,
+      "name": "è¾èç",
+      "types": [
+        "Água",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 538,
@@ -47920,6 +52751,15 @@
       ]
     },
     {
+      "id": 538,
+      "name": "ææé¬¼",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 539,
       "name": "Sawk",
       "types": [
@@ -47972,6 +52812,15 @@
           "chance": 1.0
         }
       ]
+    },
+    {
+      "id": 539,
+      "name": "æå»é¬¼",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 540,
@@ -48087,6 +52936,15 @@
       ]
     },
     {
+      "id": 540,
+      "name": "è«å®å",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 541,
       "name": "Swadloon",
       "types": [
@@ -48144,6 +53002,15 @@
       ]
     },
     {
+      "id": 541,
+      "name": "å®åè§",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 542,
       "name": "Leavanny",
       "types": [
@@ -48185,6 +53052,15 @@
           "chance": 14.4
         }
       ]
+    },
+    {
+      "id": 542,
+      "name": "ä¿å§è«",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 543,
@@ -48370,6 +53246,15 @@
       ]
     },
     {
+      "id": 543,
+      "name": "ç¾è¶³èè£",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 544,
       "name": "Whirlipede",
       "types": [
@@ -48467,6 +53352,15 @@
           "chance": 4.51
         }
       ]
+    },
+    {
+      "id": 544,
+      "name": "è½¦è½®ç",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
     },
     {
       "id": 545,
@@ -48582,6 +53476,15 @@
       ]
     },
     {
+      "id": 545,
+      "name": "èè£ç",
+      "types": [
+        "Inseto",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 546,
       "name": "Cottonee",
       "types": [
@@ -48681,6 +53584,15 @@
       ]
     },
     {
+      "id": 546,
+      "name": "æ¨æ£ç",
+      "types": [
+        "Planta",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 547,
       "name": "Whimsicott",
       "types": [
@@ -48764,6 +53676,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 547,
+      "name": "é£å¦ç²¾",
+      "types": [
+        "Planta",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 548,
@@ -48890,6 +53811,15 @@
       ]
     },
     {
+      "id": 548,
+      "name": "ç¾åæ ¹å¨å¨",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 549,
       "name": "Lilligant",
       "types": [
@@ -49000,6 +53930,15 @@
       ]
     },
     {
+      "id": 549,
+      "name": "è£å¿å°å§",
+      "types": [
+        "Planta",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 550,
       "name": "Basculin Red Striped",
       "types": [
@@ -49052,6 +53991,15 @@
           "chance": 0.59
         }
       ]
+    },
+    {
+      "id": 550,
+      "name": "éè®é²é±¼",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 551,
@@ -49251,6 +54199,15 @@
       ]
     },
     {
+      "id": 551,
+      "name": "é»ç¼é³",
+      "types": [
+        "Terra",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 552,
       "name": "Krokorok",
       "types": [
@@ -49420,6 +54377,15 @@
       ]
     },
     {
+      "id": 552,
+      "name": "æ··æ··é³",
+      "types": [
+        "Terra",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 553,
       "name": "Krookodile",
       "types": [
@@ -49547,6 +54513,15 @@
       ]
     },
     {
+      "id": 553,
+      "name": "æµæ°é³",
+      "types": [
+        "Terra",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 554,
       "name": "Darumaka",
       "types": [
@@ -49657,6 +54632,15 @@
       ]
     },
     {
+      "id": 554,
+      "name": "ç«çº¢ä¸åç¿",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 555,
       "name": "Darmanitan Standard",
       "types": [
@@ -49737,6 +54721,15 @@
           "chance": 12.2
         }
       ]
+    },
+    {
+      "id": 555,
+      "name": "è¾¾æ©çç",
+      "types": [
+        "Fogo",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 556,
@@ -49861,6 +54854,15 @@
           "chance": 4.0
         }
       ]
+    },
+    {
+      "id": 556,
+      "name": "æ²éä»äººæ",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 557,
@@ -50074,6 +55076,15 @@
       ]
     },
     {
+      "id": 557,
+      "name": "ç³å±è¹",
+      "types": [
+        "Inseto",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 558,
       "name": "Crustle",
       "types": [
@@ -50159,6 +55170,15 @@
       ]
     },
     {
+      "id": 558,
+      "name": "å²©æ®¿å±è¹",
+      "types": [
+        "Inseto",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 559,
       "name": "Scraggy",
       "types": [
@@ -50230,6 +55250,15 @@
       ]
     },
     {
+      "id": 559,
+      "name": "æ»æ»å°å­",
+      "types": [
+        "Sombrio",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 560,
       "name": "Scrafty",
       "types": [
@@ -50271,6 +55300,15 @@
           "chance": 4.28
         }
       ]
+    },
+    {
+      "id": 560,
+      "name": "å¤´å·¾æ··æ··",
+      "types": [
+        "Sombrio",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 561,
@@ -50456,6 +55494,15 @@
       ]
     },
     {
+      "id": 561,
+      "name": "è±¡å¾é¸",
+      "types": [
+        "Psíquico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 562,
       "name": "Yamask",
       "types": [
@@ -50510,6 +55557,15 @@
       ]
     },
     {
+      "id": 562,
+      "name": "å­å­é¢å·",
+      "types": [
+        "Fantasma",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 563,
       "name": "Cofagrigus",
       "types": [
@@ -50548,6 +55604,15 @@
           "chance": 5.93
         }
       ]
+    },
+    {
+      "id": 563,
+      "name": "è¿­å¤±æ£º",
+      "types": [
+        "Fantasma",
+        "Gelo"
+      ],
+      "maps": []
     },
     {
       "id": 564,
@@ -50607,6 +55672,15 @@
       ]
     },
     {
+      "id": 564,
+      "name": "åçæµ·é¾",
+      "types": [
+        "Água",
+        "Pedra"
+      ],
+      "maps": []
+    },
+    {
       "id": 565,
       "name": "Carracosta",
       "types": [
@@ -50662,6 +55736,15 @@
           "chance": 0.63
         }
       ]
+    },
+    {
+      "id": 565,
+      "name": "èéª¨æµ·é¾",
+      "types": [
+        "Água",
+        "Pedra"
+      ],
+      "maps": []
     },
     {
       "id": 566,
@@ -50791,6 +55874,15 @@
       ]
     },
     {
+      "id": 566,
+      "name": "å§ç¥å°é¸",
+      "types": [
+        "Pedra",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 567,
       "name": "Archeops",
       "types": [
@@ -50832,6 +55924,15 @@
           "chance": 0.57
         }
       ]
+    },
+    {
+      "id": 567,
+      "name": "å§ç¥å¤§é¸",
+      "types": [
+        "Pedra",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 568,
@@ -50958,6 +56059,15 @@
       ]
     },
     {
+      "id": 568,
+      "name": "ç ´ç ´è¢",
+      "types": [
+        "Veneno",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 569,
       "name": "Garbodor",
       "types": [
@@ -51024,6 +56134,15 @@
           "chance": 4.68
         }
       ]
+    },
+    {
+      "id": 569,
+      "name": "ç°å°å±±",
+      "types": [
+        "Veneno",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 570,
@@ -51136,6 +56255,15 @@
       ]
     },
     {
+      "id": 570,
+      "name": "ç´¢ç½äº",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 571,
       "name": "Zoroark",
       "types": [
@@ -51230,6 +56358,15 @@
           "chance": 1.43
         }
       ]
+    },
+    {
+      "id": 571,
+      "name": "ç´¢ç½äºå",
+      "types": [
+        "Sombrio",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 572,
@@ -51398,6 +56535,15 @@
       ]
     },
     {
+      "id": 572,
+      "name": "æ³¡æ²«æ é¼",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 573,
       "name": "Cinccino",
       "types": [
@@ -51550,6 +56696,15 @@
       ]
     },
     {
+      "id": 573,
+      "name": "å¥è¯ºæ é¼",
+      "types": [
+        "Normal",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 574,
       "name": "Gothita",
       "types": [
@@ -51632,6 +56787,15 @@
       ]
     },
     {
+      "id": 574,
+      "name": "å¥å¾·å®å®",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 575,
       "name": "Gothorita",
       "types": [
@@ -51686,6 +56850,15 @@
       ]
     },
     {
+      "id": 575,
+      "name": "å¥å¾·å°ç«¥",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 576,
       "name": "Gothitelle",
       "types": [
@@ -51738,6 +56911,15 @@
           "chance": 4.35
         }
       ]
+    },
+    {
+      "id": 576,
+      "name": "å¥å¾·å°å§",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 577,
@@ -51822,6 +57004,15 @@
       ]
     },
     {
+      "id": 577,
+      "name": "ååµç»èç",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 578,
       "name": "Duosion",
       "types": [
@@ -51890,6 +57081,15 @@
       ]
     },
     {
+      "id": 578,
+      "name": "ååµç»èç",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 579,
       "name": "Reuniclus",
       "types": [
@@ -51942,6 +57142,15 @@
           "chance": 10.9
         }
       ]
+    },
+    {
+      "id": 579,
+      "name": "äººé ç»èåµ",
+      "types": [
+        "Psíquico",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 580,
@@ -52057,6 +57266,15 @@
       ]
     },
     {
+      "id": 580,
+      "name": "é¸­å®å®",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 581,
       "name": "Swanna",
       "types": [
@@ -52112,6 +57330,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 581,
+      "name": "èå¤©é¹",
+      "types": [
+        "Água",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 582,
@@ -52182,6 +57409,15 @@
       ]
     },
     {
+      "id": 582,
+      "name": "è¿·ä½ å°",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 583,
       "name": "Vanillish",
       "types": [
@@ -52236,6 +57472,15 @@
       ]
     },
     {
+      "id": 583,
+      "name": "å¤å¤å°",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 584,
       "name": "Vanilluxe",
       "types": [
@@ -52288,6 +57533,15 @@
           "chance": 12.5
         }
       ]
+    },
+    {
+      "id": 584,
+      "name": "ååå¤å¤å°",
+      "types": [
+        "Gelo",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 585,
@@ -52403,6 +57657,15 @@
       ]
     },
     {
+      "id": 585,
+      "name": "åå­£é¹¿",
+      "types": [
+        "Normal",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 586,
       "name": "Sawsbuck",
       "types": [
@@ -52472,6 +57735,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 586,
+      "name": "èè½é¹¿",
+      "types": [
+        "Normal",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 587,
@@ -52615,6 +57887,15 @@
       ]
     },
     {
+      "id": 587,
+      "name": "çµé£é¼",
+      "types": [
+        "Elétrico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 588,
       "name": "Karrablast",
       "types": [
@@ -52751,6 +58032,15 @@
           "chance": 4.6
         }
       ]
+    },
+    {
+      "id": 588,
+      "name": "ççè«",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 589,
@@ -52892,6 +58182,15 @@
           "chance": 12.8
         }
       ]
+    },
+    {
+      "id": 589,
+      "name": "éªå£«èç",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 590,
@@ -53063,6 +58362,15 @@
       ]
     },
     {
+      "id": 590,
+      "name": "ååçè",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 591,
       "name": "Amoonguss",
       "types": [
@@ -53148,6 +58456,15 @@
       ]
     },
     {
+      "id": 591,
+      "name": "è´¥é²çè",
+      "types": [
+        "Planta",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 592,
       "name": "Frillish Male",
       "types": [
@@ -53247,6 +58564,15 @@
       ]
     },
     {
+      "id": 592,
+      "name": "è½»é£é£",
+      "types": [
+        "Água",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 593,
       "name": "Jellicent Male",
       "types": [
@@ -53316,6 +58642,15 @@
           "chance": 13.2
         }
       ]
+    },
+    {
+      "id": 593,
+      "name": "èåå",
+      "types": [
+        "Água",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 594,
@@ -53384,6 +58719,15 @@
           "chance": 7.62
         }
       ]
+    },
+    {
+      "id": 594,
+      "name": "ä¿å§æ¼æ³¢",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 595,
@@ -53513,6 +58857,15 @@
       ]
     },
     {
+      "id": 595,
+      "name": "çµçµè«",
+      "types": [
+        "Inseto",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
       "id": 596,
       "name": "Galvantula",
       "types": [
@@ -53610,6 +58963,15 @@
           "chance": 11.7
         }
       ]
+    },
+    {
+      "id": 596,
+      "name": "çµèè",
+      "types": [
+        "Inseto",
+        "Elétrico"
+      ],
+      "maps": []
     },
     {
       "id": 597,
@@ -53739,6 +59101,15 @@
       ]
     },
     {
+      "id": 597,
+      "name": "ç§å­éç",
+      "types": [
+        "Planta",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 598,
       "name": "Ferrothorn",
       "types": [
@@ -53822,6 +59193,15 @@
           "chance": 11.7
         }
       ]
+    },
+    {
+      "id": 598,
+      "name": "åæåé",
+      "types": [
+        "Planta",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 599,
@@ -53976,6 +59356,15 @@
       ]
     },
     {
+      "id": 599,
+      "name": "é½¿è½®å¿",
+      "types": [
+        "Aço",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
       "id": 600,
       "name": "Klang",
       "types": [
@@ -54100,6 +59489,15 @@
       ]
     },
     {
+      "id": 600,
+      "name": "é½¿è½®ç»",
+      "types": [
+        "Aço",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 601,
       "name": "Klinklang",
       "types": [
@@ -54222,6 +59620,15 @@
           "chance": 10.7
         }
       ]
+    },
+    {
+      "id": 601,
+      "name": "é½¿è½®æª",
+      "types": [
+        "Aço",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 602,
@@ -54348,6 +59755,15 @@
       ]
     },
     {
+      "id": 602,
+      "name": "éº»éº»å°é±¼",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 603,
       "name": "Eelektrik",
       "types": [
@@ -54414,6 +59830,15 @@
           "chance": 1.81
         }
       ]
+    },
+    {
+      "id": 603,
+      "name": "éº»éº»é³",
+      "types": [
+        "Elétrico",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 604,
@@ -54498,6 +59923,15 @@
       ]
     },
     {
+      "id": 604,
+      "name": "éº»éº»é³é±¼ç",
+      "types": [
+        "Elétrico",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 605,
       "name": "Elgyem",
       "types": [
@@ -54580,6 +60014,15 @@
       ]
     },
     {
+      "id": 605,
+      "name": "å°ç°æª",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 606,
       "name": "Beheeyem",
       "types": [
@@ -54618,6 +60061,15 @@
           "chance": 2.06
         }
       ]
+    },
+    {
+      "id": 606,
+      "name": "å¤§å®æª",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 607,
@@ -54719,6 +60171,15 @@
       ]
     },
     {
+      "id": 607,
+      "name": "çåçµ",
+      "types": [
+        "Fantasma",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 608,
       "name": "Lampent",
       "types": [
@@ -54776,6 +60237,15 @@
       ]
     },
     {
+      "id": 608,
+      "name": "ç¯ç«å¹½çµ",
+      "types": [
+        "Fantasma",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 609,
       "name": "Chandelure",
       "types": [
@@ -54817,6 +60287,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 609,
+      "name": "æ°´æ¶ç¯ç«çµ",
+      "types": [
+        "Fantasma",
+        "Fogo"
+      ],
+      "maps": []
     },
     {
       "id": 610,
@@ -54915,6 +60394,15 @@
       ]
     },
     {
+      "id": 610,
+      "name": "çç",
+      "types": [
+        "Dragão",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 611,
       "name": "Fraxure",
       "types": [
@@ -54983,6 +60471,15 @@
       ]
     },
     {
+      "id": 611,
+      "name": "æ§çé¾",
+      "types": [
+        "Dragão",
+        "Sombrio"
+      ],
+      "maps": []
+    },
+    {
       "id": 612,
       "name": "Haxorus",
       "types": [
@@ -55049,6 +60546,15 @@
           "chance": 5.61
         }
       ]
+    },
+    {
+      "id": 612,
+      "name": "åæ§æé¾",
+      "types": [
+        "Dragão",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 613,
@@ -55133,6 +60639,15 @@
       ]
     },
     {
+      "id": 613,
+      "name": "å·åç",
+      "types": [
+        "Gelo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 614,
       "name": "Beartic",
       "types": [
@@ -55201,6 +60716,15 @@
       ]
     },
     {
+      "id": 614,
+      "name": "å»åç",
+      "types": [
+        "Gelo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 615,
       "name": "Cryogonal",
       "types": [
@@ -55241,6 +60765,15 @@
       ]
     },
     {
+      "id": 615,
+      "name": "å ä½éªè±",
+      "types": [
+        "Gelo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 616,
       "name": "Shelmet",
       "types": [
@@ -55281,6 +60814,15 @@
       ]
     },
     {
+      "id": 616,
+      "name": "å°å´è",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 617,
       "name": "Accelgor",
       "types": [
@@ -55319,6 +60861,15 @@
           "chance": 15.6
         }
       ]
+    },
+    {
+      "id": 617,
+      "name": "ææ·è«",
+      "types": [
+        "Inseto",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 618,
@@ -55418,6 +60969,15 @@
           "chance": 0.56
         }
       ]
+    },
+    {
+      "id": 618,
+      "name": "æ³¥å·´é±¼",
+      "types": [
+        "Terra",
+        "Elétrico"
+      ],
+      "maps": []
     },
     {
       "id": 619,
@@ -55558,6 +61118,15 @@
       ]
     },
     {
+      "id": 619,
+      "name": "åå¤«é¼¬",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 620,
       "name": "Mienshao",
       "types": [
@@ -55652,6 +61221,15 @@
           "chance": 12.5
         }
       ]
+    },
+    {
+      "id": 620,
+      "name": "å¸ç¶é¼¬",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 621,
@@ -55762,6 +61340,15 @@
           "chance": 6.53
         }
       ]
+    },
+    {
+      "id": 621,
+      "name": "èµ¤é¢é¾",
+      "types": [
+        "Dragão",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 622,
@@ -55891,6 +61478,15 @@
       ]
     },
     {
+      "id": 622,
+      "name": "æ³¥å¶å°äºº",
+      "types": [
+        "Terra",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 623,
       "name": "Golurk",
       "types": [
@@ -55974,6 +61570,15 @@
           "chance": 5.0
         }
       ]
+    },
+    {
+      "id": 623,
+      "name": "æ³¥å¶å·¨äºº",
+      "types": [
+        "Terra",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 624,
@@ -56131,6 +61736,15 @@
       ]
     },
     {
+      "id": 624,
+      "name": "é©¹åå°åµ",
+      "types": [
+        "Sombrio",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 625,
       "name": "Bisharp",
       "types": [
@@ -56272,6 +61886,15 @@
       ]
     },
     {
+      "id": 625,
+      "name": "åæ©å¸ä»¤",
+      "types": [
+        "Sombrio",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
       "id": 626,
       "name": "Bouffalant",
       "types": [
@@ -56310,6 +61933,15 @@
           "chance": 5.71
         }
       ]
+    },
+    {
+      "id": 626,
+      "name": "çç¸å¤´æ°´ç",
+      "types": [
+        "Normal",
+        "Lutador"
+      ],
+      "maps": []
     },
     {
       "id": 627,
@@ -56509,6 +62141,15 @@
       ]
     },
     {
+      "id": 627,
+      "name": "æ¯å¤´å°é¹°",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 628,
       "name": "Braviary",
       "types": [
@@ -56606,6 +62247,15 @@
           "chance": 5.71
         }
       ]
+    },
+    {
+      "id": 628,
+      "name": "åå£«éé¹°",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 629,
@@ -56763,6 +62413,15 @@
       ]
     },
     {
+      "id": 629,
+      "name": "ç§é¹°ä¸«å¤´",
+      "types": [
+        "Sombrio",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 630,
       "name": "Mandibuzz",
       "types": [
@@ -56804,6 +62463,15 @@
           "chance": 2.06
         }
       ]
+    },
+    {
+      "id": 630,
+      "name": "ç§é¹°å¨",
+      "types": [
+        "Sombrio",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 631,
@@ -56900,6 +62568,15 @@
           "chance": 0.62
         }
       ]
+    },
+    {
+      "id": 631,
+      "name": "çèå½",
+      "types": [
+        "Fogo",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 632,
@@ -57027,6 +62704,15 @@
           "chance": 0.62
         }
       ]
+    },
+    {
+      "id": 632,
+      "name": "éè",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
     },
     {
       "id": 633,
@@ -57184,6 +62870,15 @@
       ]
     },
     {
+      "id": 633,
+      "name": "åé¦é¾",
+      "types": [
+        "Sombrio",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 634,
       "name": "Zweilous",
       "types": [
@@ -57297,6 +62992,15 @@
       ]
     },
     {
+      "id": 634,
+      "name": "åé¦æ´é¾",
+      "types": [
+        "Sombrio",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 635,
       "name": "Hydreigon",
       "types": [
@@ -57394,6 +63098,15 @@
           "chance": 0.63
         }
       ]
+    },
+    {
+      "id": 635,
+      "name": "ä¸é¦æ¶é¾",
+      "types": [
+        "Sombrio",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 636,
@@ -57551,6 +63264,15 @@
       ]
     },
     {
+      "id": 636,
+      "name": "çç§è«",
+      "types": [
+        "Inseto",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 637,
       "name": "Volcarona",
       "types": [
@@ -57594,6 +63316,24 @@
       ]
     },
     {
+      "id": 637,
+      "name": "ç«ç¥è¾",
+      "types": [
+        "Inseto",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 638,
+      "name": "Cobalion",
+      "types": [
+        "Aço",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 638,
       "name": "Cobalion",
       "types": [
@@ -57613,7 +63353,7 @@
     },
     {
       "id": 638,
-      "name": "Cobalion",
+      "name": "å¾å¸è·¯ç¿",
       "types": [
         "Aço",
         "Lutador"
@@ -57648,6 +63388,24 @@
       "maps": []
     },
     {
+      "id": 639,
+      "name": "ä»£æåºç¿",
+      "types": [
+        "Pedra",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 640,
+      "name": "Virizion",
+      "types": [
+        "Planta",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 640,
       "name": "Virizion",
       "types": [
@@ -57667,7 +63425,7 @@
     },
     {
       "id": 640,
-      "name": "Virizion",
+      "name": "æ¯ååç¿",
       "types": [
         "Planta",
         "Lutador"
@@ -57695,6 +63453,15 @@
       "name": "Tornadus Incarnate",
       "types": [
         "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 641,
+      "name": "é¾å·äº",
+      "types": [
+        "Voador",
+        "Fantasma"
       ],
       "maps": []
     },
@@ -57719,6 +63486,15 @@
     {
       "id": 642,
       "name": "Thundurus Incarnate",
+      "types": [
+        "Elétrico",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 642,
+      "name": "é·çµäº",
       "types": [
         "Elétrico",
         "Voador"
@@ -57746,6 +63522,15 @@
     {
       "id": 643,
       "name": "Reshiram",
+      "types": [
+        "Dragão",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 643,
+      "name": "è±å¸æå§",
       "types": [
         "Dragão",
         "Fogo"
@@ -57773,6 +63558,15 @@
     {
       "id": 644,
       "name": "Zekrom",
+      "types": [
+        "Dragão",
+        "Elétrico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 644,
+      "name": "æ·åç½å§",
       "types": [
         "Dragão",
         "Elétrico"
@@ -57800,6 +63594,15 @@
     {
       "id": 645,
       "name": "Landorus Incarnate",
+      "types": [
+        "Terra",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 645,
+      "name": "åå°äº",
       "types": [
         "Terra",
         "Voador"
@@ -57827,6 +63630,15 @@
     {
       "id": 646,
       "name": "Kyurem",
+      "types": [
+        "Dragão",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 646,
+      "name": "éé·å§",
       "types": [
         "Dragão",
         "Gelo"
@@ -57854,6 +63666,15 @@
     {
       "id": 647,
       "name": "Keldeo Ordinary",
+      "types": [
+        "Água",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 647,
+      "name": "å¯è·¯è¿ªæ¬§",
       "types": [
         "Água",
         "Lutador"
@@ -57881,6 +63702,15 @@
     {
       "id": 648,
       "name": "Meloetta Aria",
+      "types": [
+        "Normal",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 648,
+      "name": "ç¾æ´è¶å¡",
       "types": [
         "Normal",
         "Psíquico"
@@ -57908,6 +63738,15 @@
     {
       "id": 649,
       "name": "Genesect",
+      "types": [
+        "Inseto",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
+      "id": 649,
+      "name": "çè¯ºèµåç¹",
       "types": [
         "Inseto",
         "Aço"
@@ -58193,6 +64032,15 @@
       ]
     },
     {
+      "id": 650,
+      "name": "ååæ ",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 651,
       "name": "Quilladin",
       "types": [
@@ -58415,6 +64263,15 @@
       ]
     },
     {
+      "id": 651,
+      "name": "èèåå",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 652,
       "name": "Chesnaught",
       "types": [
@@ -58598,6 +64455,15 @@
       ]
     },
     {
+      "id": 652,
+      "name": "å¸éå¡é",
+      "types": [
+        "Planta",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 653,
       "name": "Fennekin",
       "types": [
@@ -58764,6 +64630,15 @@
       ]
     },
     {
+      "id": 653,
+      "name": "ç«çç¸",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 654,
       "name": "Braixen",
       "types": [
@@ -58916,6 +64791,15 @@
       ]
     },
     {
+      "id": 654,
+      "name": "é¿å°¾ç«ç",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 655,
       "name": "Delphox",
       "types": [
@@ -59041,6 +64925,15 @@
           "chance": 0.7
         }
       ]
+    },
+    {
+      "id": 655,
+      "name": "å¦ç«çº¢ç",
+      "types": [
+        "Fogo",
+        "Psíquico"
+      ],
+      "maps": []
     },
     {
       "id": 656,
@@ -59209,6 +65102,15 @@
       ]
     },
     {
+      "id": 656,
+      "name": "å±å±æ³¡è",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 657,
       "name": "Frogadier",
       "types": [
@@ -59347,6 +65249,15 @@
       ]
     },
     {
+      "id": 657,
+      "name": "å±å¤´è",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 658,
       "name": "Greninja",
       "types": [
@@ -59444,6 +65355,15 @@
           "chance": 0.73
         }
       ]
+    },
+    {
+      "id": 658,
+      "name": "ç²è´ºå¿è",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 659,
@@ -59682,6 +65602,15 @@
       ]
     },
     {
+      "id": 659,
+      "name": "ææå",
+      "types": [
+        "Normal",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
       "id": 660,
       "name": "Diggersby",
       "types": [
@@ -59779,6 +65708,15 @@
           "chance": 2.86
         }
       ]
+    },
+    {
+      "id": 660,
+      "name": "æå°å",
+      "types": [
+        "Normal",
+        "Terra"
+      ],
+      "maps": []
     },
     {
       "id": 661,
@@ -59978,6 +65916,15 @@
       ]
     },
     {
+      "id": 661,
+      "name": "å°ç®­é",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 662,
       "name": "Fletchinder",
       "types": [
@@ -60063,6 +66010,15 @@
       ]
     },
     {
+      "id": 662,
+      "name": "ç«ç®­é",
+      "types": [
+        "Fogo",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 663,
       "name": "Talonflame",
       "types": [
@@ -60146,6 +66102,15 @@
           "chance": 2.42
         }
       ]
+    },
+    {
+      "id": 663,
+      "name": "çç®­é¹°",
+      "types": [
+        "Fogo",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 664,
@@ -60342,6 +66307,15 @@
       ]
     },
     {
+      "id": 664,
+      "name": "ç²è¶è«",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 665,
       "name": "Spewpa",
       "types": [
@@ -60522,6 +66496,15 @@
       ]
     },
     {
+      "id": 665,
+      "name": "ç²è¶è¹",
+      "types": [
+        "Inseto",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 666,
       "name": "Vivillon",
       "types": [
@@ -60691,6 +66674,15 @@
       ]
     },
     {
+      "id": 666,
+      "name": "å½©ç²è¶",
+      "types": [
+        "Inseto",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 667,
       "name": "Litleo",
       "types": [
@@ -60846,6 +66838,15 @@
       ]
     },
     {
+      "id": 667,
+      "name": "å°ç®ç®",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 668,
       "name": "Pyroar Male",
       "types": [
@@ -60959,6 +66960,15 @@
       ]
     },
     {
+      "id": 668,
+      "name": "ç«çç®",
+      "types": [
+        "Fogo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 669,
       "name": "Flabebe",
       "types": [
@@ -61013,6 +67023,15 @@
       ]
     },
     {
+      "id": 669,
+      "name": "è±èè",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 670,
       "name": "Floette",
       "types": [
@@ -61053,6 +67072,15 @@
       ]
     },
     {
+      "id": 670,
+      "name": "è±å¶è",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 671,
       "name": "Florges",
       "types": [
@@ -61091,6 +67119,15 @@
           "chance": 1.14
         }
       ]
+    },
+    {
+      "id": 671,
+      "name": "è±æ´å¤«äºº",
+      "types": [
+        "Fada",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 672,
@@ -61189,6 +67226,15 @@
       ]
     },
     {
+      "id": 672,
+      "name": "åéªå°ç¾",
+      "types": [
+        "Planta",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 673,
       "name": "Gogoat",
       "types": [
@@ -61227,6 +67273,15 @@
           "chance": 2.52
         }
       ]
+    },
+    {
+      "id": 673,
+      "name": "åéªå±±ç¾",
+      "types": [
+        "Planta",
+        "Voador"
+      ],
+      "maps": []
     },
     {
       "id": 674,
@@ -61395,6 +67450,15 @@
       ]
     },
     {
+      "id": 674,
+      "name": "é¡½ç®çç«",
+      "types": [
+        "Lutador",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 675,
       "name": "Pangoro",
       "types": [
@@ -61506,6 +67570,15 @@
           "chance": 2.42
         }
       ]
+    },
+    {
+      "id": 675,
+      "name": "é¸éçç«",
+      "types": [
+        "Lutador",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 676,
@@ -61604,6 +67677,15 @@
       ]
     },
     {
+      "id": 676,
+      "name": "å¤ä¸½ç±³äº",
+      "types": [
+        "Normal",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 677,
       "name": "Espurr",
       "types": [
@@ -61756,6 +67838,15 @@
       ]
     },
     {
+      "id": 677,
+      "name": "å¦åµ",
+      "types": [
+        "Psíquico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 678,
       "name": "Meowstic Male",
       "types": [
@@ -61878,6 +67969,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 678,
+      "name": "è¶è½å¦åµ",
+      "types": [
+        "Psíquico",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 679,
@@ -62035,6 +68135,15 @@
       ]
     },
     {
+      "id": 679,
+      "name": "ç¬åé",
+      "types": [
+        "Aço",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 680,
       "name": "Doublade",
       "types": [
@@ -62106,6 +68215,15 @@
       ]
     },
     {
+      "id": 680,
+      "name": "ååé",
+      "types": [
+        "Aço",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 681,
       "name": "Aegislash Shield",
       "types": [
@@ -62161,6 +68279,15 @@
           "chance": 2.86
         }
       ]
+    },
+    {
+      "id": 681,
+      "name": "åç¾åæª",
+      "types": [
+        "Aço",
+        "Fantasma"
+      ],
+      "maps": []
     },
     {
       "id": 682,
@@ -62245,6 +68372,15 @@
       ]
     },
     {
+      "id": 682,
+      "name": "ç²é¦é¦",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 683,
       "name": "Aromatisse",
       "types": [
@@ -62285,6 +68421,15 @@
       ]
     },
     {
+      "id": 683,
+      "name": "è³é¦ç²¾",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 684,
       "name": "Swirlix",
       "types": [
@@ -62367,6 +68512,15 @@
       ]
     },
     {
+      "id": 684,
+      "name": "ç»µç»µæ³¡è",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 685,
       "name": "Slurpuff",
       "types": [
@@ -62447,6 +68601,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 685,
+      "name": "èçå¦®",
+      "types": [
+        "Fada",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 686,
@@ -62632,6 +68795,15 @@
       ]
     },
     {
+      "id": 686,
+      "name": "å¥½å¦é±¿",
+      "types": [
+        "Sombrio",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 687,
       "name": "Malamar",
       "types": [
@@ -62731,6 +68903,15 @@
       ]
     },
     {
+      "id": 687,
+      "name": "ä¹è´¼ç",
+      "types": [
+        "Sombrio",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
       "id": 688,
       "name": "Binacle",
       "types": [
@@ -62830,6 +69011,15 @@
       ]
     },
     {
+      "id": 688,
+      "name": "é¾èè",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 689,
       "name": "Barbaracle",
       "types": [
@@ -62885,6 +69075,15 @@
           "chance": 2.64
         }
       ]
+    },
+    {
+      "id": 689,
+      "name": "é¾è¶³å·¨é",
+      "types": [
+        "Pedra",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 690,
@@ -62986,6 +69185,15 @@
       ]
     },
     {
+      "id": 690,
+      "name": "ååè»",
+      "types": [
+        "Veneno",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 691,
       "name": "Dragalge",
       "types": [
@@ -63027,6 +69235,15 @@
           "chance": 1.06
         }
       ]
+    },
+    {
+      "id": 691,
+      "name": "æ¯è»é¾",
+      "types": [
+        "Veneno",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 692,
@@ -63111,6 +69328,15 @@
       ]
     },
     {
+      "id": 692,
+      "name": "éèæªè¾",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 693,
       "name": "Clawitzer",
       "types": [
@@ -63149,6 +69375,15 @@
           "chance": 2.64
         }
       ]
+    },
+    {
+      "id": 693,
+      "name": "é¢ç®èè¾",
+      "types": [
+        "Água",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 694,
@@ -63250,6 +69485,15 @@
       ]
     },
     {
+      "id": 694,
+      "name": "ä¼çµè¥",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 695,
       "name": "Heliolisk",
       "types": [
@@ -63333,6 +69577,15 @@
           "chance": 2.58
         }
       ]
+    },
+    {
+      "id": 695,
+      "name": "åçµä¼è¥",
+      "types": [
+        "Elétrico",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 696,
@@ -63462,6 +69715,15 @@
       ]
     },
     {
+      "id": 696,
+      "name": "å®å®æ´é¾",
+      "types": [
+        "Pedra",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 697,
       "name": "Tyrantrum",
       "types": [
@@ -63517,6 +69779,15 @@
           "chance": 0.7
         }
       ]
+    },
+    {
+      "id": 697,
+      "name": "æªé¢é¾",
+      "types": [
+        "Pedra",
+        "Dragão"
+      ],
+      "maps": []
     },
     {
       "id": 698,
@@ -63688,6 +69959,15 @@
       ]
     },
     {
+      "id": 698,
+      "name": "å°éªé¾",
+      "types": [
+        "Pedra",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 699,
       "name": "Aurorus",
       "types": [
@@ -63815,6 +70095,15 @@
       ]
     },
     {
+      "id": 699,
+      "name": "å°éªå·¨é¾",
+      "types": [
+        "Pedra",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
       "id": 700,
       "name": "Sylveon",
       "types": [
@@ -63937,6 +70226,15 @@
           "chance": 0.75
         }
       ]
+    },
+    {
+      "id": 700,
+      "name": "ä»å­ä¼å¸",
+      "types": [
+        "Fada",
+        "Sombrio"
+      ],
+      "maps": []
     },
     {
       "id": 701,
@@ -64276,6 +70574,15 @@
       ]
     },
     {
+      "id": 701,
+      "name": "æè§é¹°äºº",
+      "types": [
+        "Lutador",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 702,
       "name": "Dedenne",
       "types": [
@@ -64415,6 +70722,15 @@
           "chance": 0.15
         }
       ]
+    },
+    {
+      "id": 702,
+      "name": "ååé¼",
+      "types": [
+        "Elétrico",
+        "Fada"
+      ],
+      "maps": []
     },
     {
       "id": 703,
@@ -64628,6 +70944,15 @@
       ]
     },
     {
+      "id": 703,
+      "name": "å°ç¢é»",
+      "types": [
+        "Pedra",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 704,
       "name": "Goomy",
       "types": [
@@ -64682,6 +71007,15 @@
       ]
     },
     {
+      "id": 704,
+      "name": "é»é»å®",
+      "types": [
+        "Dragão",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 705,
       "name": "Sliggoo",
       "types": [
@@ -64722,6 +71056,15 @@
       ]
     },
     {
+      "id": 705,
+      "name": "é»ç¾å¿",
+      "types": [
+        "Dragão",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 706,
       "name": "Goodra",
       "types": [
@@ -64760,6 +71103,15 @@
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": 706,
+      "name": "é»ç¾é¾",
+      "types": [
+        "Dragão",
+        "Água"
+      ],
+      "maps": []
     },
     {
       "id": 707,
@@ -64903,6 +71255,15 @@
       ]
     },
     {
+      "id": 707,
+      "name": "é¥åå¿",
+      "types": [
+        "Aço",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 708,
       "name": "Phantump",
       "types": [
@@ -65114,6 +71475,15 @@
       ]
     },
     {
+      "id": 708,
+      "name": "å°æ¨çµ",
+      "types": [
+        "Fantasma",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 709,
       "name": "Trevenant",
       "types": [
@@ -65323,6 +71693,15 @@
           "chance": 2.29
         }
       ]
+    },
+    {
+      "id": 709,
+      "name": "æ½æ¨å¦",
+      "types": [
+        "Fantasma",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 710,
@@ -65466,6 +71845,15 @@
       ]
     },
     {
+      "id": 710,
+      "name": "åçç²¾",
+      "types": [
+        "Fantasma",
+        "Planta"
+      ],
+      "maps": []
+    },
+    {
       "id": 711,
       "name": "Gourgeist Average",
       "types": [
@@ -65563,6 +71951,15 @@
           "chance": 2.64
         }
       ]
+    },
+    {
+      "id": 711,
+      "name": "åçæªäºº",
+      "types": [
+        "Fantasma",
+        "Planta"
+      ],
+      "maps": []
     },
     {
       "id": 712,
@@ -65675,6 +72072,15 @@
       ]
     },
     {
+      "id": 712,
+      "name": "å°å®",
+      "types": [
+        "Gelo",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
       "id": 713,
       "name": "Avalugg",
       "types": [
@@ -65769,6 +72175,15 @@
           "chance": 3.05
         }
       ]
+    },
+    {
+      "id": 713,
+      "name": "å°å²©æª",
+      "types": [
+        "Gelo",
+        "Normal"
+      ],
+      "maps": []
     },
     {
       "id": 714,
@@ -65912,6 +72327,15 @@
       ]
     },
     {
+      "id": 714,
+      "name": "å¡è",
+      "types": [
+        "Voador",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 715,
       "name": "Noivern",
       "types": [
@@ -65969,6 +72393,23 @@
       ]
     },
     {
+      "id": 715,
+      "name": "é³æ³¢é¾",
+      "types": [
+        "Voador",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
+      "id": 716,
+      "name": "Xerneas",
+      "types": [
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 716,
       "name": "Xerneas",
       "types": [
@@ -65986,9 +72427,10 @@
     },
     {
       "id": 716,
-      "name": "Xerneas",
+      "name": "å²å°å°¼äºæ¯",
       "types": [
-        "Fada"
+        "Fada",
+        "Normal"
       ],
       "maps": []
     },
@@ -66013,6 +72455,15 @@
     {
       "id": 717,
       "name": "Yveltal",
+      "types": [
+        "Sombrio",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 717,
+      "name": "ä¼è£´å°å¡å°",
       "types": [
         "Sombrio",
         "Voador"
@@ -66047,6 +72498,24 @@
       "maps": []
     },
     {
+      "id": 718,
+      "name": "åºæ ¼å°å¾·",
+      "types": [
+        "Dragão",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 719,
+      "name": "Diancie",
+      "types": [
+        "Pedra",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 719,
       "name": "Diancie",
       "types": [
@@ -66066,7 +72535,7 @@
     },
     {
       "id": 719,
-      "name": "Diancie",
+      "name": "èå®å¸",
       "types": [
         "Pedra",
         "Fada"
@@ -66101,6 +72570,24 @@
       "maps": []
     },
     {
+      "id": 720,
+      "name": "è¡å¸",
+      "types": [
+        "Psíquico",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 721,
+      "name": "Volcanion",
+      "types": [
+        "Fogo",
+        "Água"
+      ],
+      "maps": []
+    },
+    {
       "id": 721,
       "name": "Volcanion",
       "types": [
@@ -66120,7 +72607,7 @@
     },
     {
       "id": 721,
-      "name": "Volcanion",
+      "name": "æ³¢å°å¯å°¼æ©",
       "types": [
         "Fogo",
         "Água"
@@ -66152,6 +72639,24 @@
       "maps": []
     },
     {
+      "id": 728,
+      "name": "ççæµ·ç®",
+      "types": [
+        "Água",
+        "Normal"
+      ],
+      "maps": []
+    },
+    {
+      "id": 733,
+      "name": "Toucannon",
+      "types": [
+        "Normal",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
       "id": 733,
       "name": "Toucannon",
       "types": [
@@ -66171,7 +72676,7 @@
     },
     {
       "id": 733,
-      "name": "Toucannon",
+      "name": "é³å´å¤§é¸",
       "types": [
         "Normal",
         "Voador"
@@ -66199,6 +72704,15 @@
       "name": "Wishiwashi Solo",
       "types": [
         "Água"
+      ],
+      "maps": []
+    },
+    {
+      "id": 746,
+      "name": "å¼±ä¸é±¼",
+      "types": [
+        "Água",
+        "Normal"
       ],
       "maps": []
     },
@@ -66223,6 +72737,15 @@
     {
       "id": 769,
       "name": "Sandygast",
+      "types": [
+        "Fantasma",
+        "Terra"
+      ],
+      "maps": []
+    },
+    {
+      "id": 769,
+      "name": "æ²ä¸å¨",
       "types": [
         "Fantasma",
         "Terra"
@@ -66257,6 +72780,24 @@
       "maps": []
     },
     {
+      "id": 779,
+      "name": "ç£¨çå½©ç®é±¼",
+      "types": [
+        "Água",
+        "Psíquico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 793,
+      "name": "Nihilego",
+      "types": [
+        "Pedra",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
       "id": 793,
       "name": "Nihilego",
       "types": [
@@ -66276,7 +72817,7 @@
     },
     {
       "id": 793,
-      "name": "Nihilego",
+      "name": "èå¾ä¼å¾·",
       "types": [
         "Pedra",
         "Veneno"
@@ -66311,6 +72852,24 @@
       "maps": []
     },
     {
+      "id": 794,
+      "name": "çèè",
+      "types": [
+        "Inseto",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 795,
+      "name": "Pheromosa",
+      "types": [
+        "Inseto",
+        "Lutador"
+      ],
+      "maps": []
+    },
+    {
       "id": 795,
       "name": "Pheromosa",
       "types": [
@@ -66330,7 +72889,7 @@
     },
     {
       "id": 795,
-      "name": "Pheromosa",
+      "name": "è´¹æ´ç¾è",
       "types": [
         "Inseto",
         "Lutador"
@@ -66358,6 +72917,15 @@
       "name": "Xurkitree",
       "types": [
         "Elétrico"
+      ],
+      "maps": []
+    },
+    {
+      "id": 796,
+      "name": "çµææ¨",
+      "types": [
+        "Elétrico",
+        "Normal"
       ],
       "maps": []
     },
@@ -66382,6 +72950,15 @@
     {
       "id": 797,
       "name": "Celesteela",
+      "types": [
+        "Aço",
+        "Voador"
+      ],
+      "maps": []
+    },
+    {
+      "id": 797,
+      "name": "éç«è¾å¤",
       "types": [
         "Aço",
         "Voador"
@@ -66416,6 +72993,24 @@
       "maps": []
     },
     {
+      "id": 798,
+      "name": "çº¸å¾¡å",
+      "types": [
+        "Planta",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
+      "id": 799,
+      "name": "Guzzlord",
+      "types": [
+        "Sombrio",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
       "id": 799,
       "name": "Guzzlord",
       "types": [
@@ -66435,7 +73030,7 @@
     },
     {
       "id": 799,
-      "name": "Guzzlord",
+      "name": "æ¶é£å¤§ç",
       "types": [
         "Sombrio",
         "Dragão"
@@ -66463,6 +73058,24 @@
       "name": "Poipole",
       "types": [
         "Veneno"
+      ],
+      "maps": []
+    },
+    {
+      "id": 803,
+      "name": "æ¯è´æ¯",
+      "types": [
+        "Veneno",
+        "Dragão"
+      ],
+      "maps": []
+    },
+    {
+      "id": 804,
+      "name": "Naganadel",
+      "types": [
+        "Veneno",
+        "Dragão"
       ],
       "maps": []
     },
@@ -66486,7 +73099,7 @@
     },
     {
       "id": 804,
-      "name": "Naganadel",
+      "name": "åé¢éé¾",
       "types": [
         "Veneno",
         "Dragão"
@@ -66521,6 +73134,24 @@
       "maps": []
     },
     {
+      "id": 805,
+      "name": "åç£ç³",
+      "types": [
+        "Pedra",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
+      "id": 806,
+      "name": "Blacephalon",
+      "types": [
+        "Fogo",
+        "Fantasma"
+      ],
+      "maps": []
+    },
+    {
       "id": 806,
       "name": "Blacephalon",
       "types": [
@@ -66540,7 +73171,7 @@
     },
     {
       "id": 806,
-      "name": "Blacephalon",
+      "name": "ç °å¤´å°ä¸",
       "types": [
         "Fogo",
         "Fantasma"
@@ -66568,6 +73199,15 @@
       "name": "Sobble",
       "types": [
         "Água"
+      ],
+      "maps": []
+    },
+    {
+      "id": 816,
+      "name": "æ³ªç¼è¥",
+      "types": [
+        "Água",
+        "Normal"
       ],
       "maps": []
     },
@@ -66592,6 +73232,15 @@
     {
       "id": 823,
       "name": "Corviknight",
+      "types": [
+        "Voador",
+        "Aço"
+      ],
+      "maps": []
+    },
+    {
+      "id": 823,
+      "name": "é¢é é¸¦",
       "types": [
         "Voador",
         "Aço"
@@ -66626,6 +73275,24 @@
       "maps": []
     },
     {
+      "id": 838,
+      "name": "å¤§ç­è½¦",
+      "types": [
+        "Pedra",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 839,
+      "name": "Coalossal",
+      "types": [
+        "Pedra",
+        "Fogo"
+      ],
+      "maps": []
+    },
+    {
       "id": 839,
       "name": "Coalossal",
       "types": [
@@ -66645,7 +73312,7 @@
     },
     {
       "id": 839,
-      "name": "Coalossal",
+      "name": "å·¨ç­å±±",
       "types": [
         "Pedra",
         "Fogo"
@@ -66680,6 +73347,24 @@
       "maps": []
     },
     {
+      "id": 849,
+      "name": "é¢¤å¼¦è¾è",
+      "types": [
+        "Elétrico",
+        "Veneno"
+      ],
+      "maps": []
+    },
+    {
+      "id": 851,
+      "name": "Centiskorch",
+      "types": [
+        "Fogo",
+        "Inseto"
+      ],
+      "maps": []
+    },
+    {
       "id": 851,
       "name": "Centiskorch",
       "types": [
@@ -66699,7 +73384,7 @@
     },
     {
       "id": 851,
-      "name": "Centiskorch",
+      "name": "çç°è£",
       "types": [
         "Fogo",
         "Inseto"
@@ -66734,6 +73419,24 @@
       "maps": []
     },
     {
+      "id": 859,
+      "name": "æ£èå°å¦",
+      "types": [
+        "Sombrio",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
+      "id": 860,
+      "name": "Morgrem",
+      "types": [
+        "Sombrio",
+        "Fada"
+      ],
+      "maps": []
+    },
+    {
       "id": 860,
       "name": "Morgrem",
       "types": [
@@ -66753,7 +73456,7 @@
     },
     {
       "id": 860,
-      "name": "Morgrem",
+      "name": "è¯å¬é­",
       "types": [
         "Sombrio",
         "Fada"
@@ -66781,6 +73484,15 @@
       "name": "Cursola",
       "types": [
         "Fantasma"
+      ],
+      "maps": []
+    },
+    {
+      "id": 864,
+      "name": "é­çµçç",
+      "types": [
+        "Fantasma",
+        "Normal"
       ],
       "maps": []
     },
@@ -66805,6 +73517,15 @@
     {
       "id": 881,
       "name": "Arctozolt",
+      "types": [
+        "Elétrico",
+        "Gelo"
+      ],
+      "maps": []
+    },
+    {
+      "id": 881,
+      "name": "é·é¸æµ·å½",
       "types": [
         "Elétrico",
         "Gelo"
@@ -69170,8 +75891,8 @@
     }
   },
   "crawl": {
-    "speciesPages": 2241,
-    "validSpecies": 2241,
+    "speciesPages": 2988,
+    "validSpecies": 2988,
     "errors": 0
   }
 }
