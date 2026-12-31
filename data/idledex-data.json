@@ -1,7 +1,7 @@
 {
   "version": "V12.2",
   "source": "https://wiki.idledex.com/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "pokemon": [
     {
       "id": 1,
@@ -4309,7 +4309,7 @@
       "name": "Pixi",
       "types": [
         "Fada",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -4370,7 +4370,7 @@
       "name": "MÃ©lodelfe",
       "types": [
         "Fada",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -4379,7 +4379,7 @@
       "name": "Clefable",
       "types": [
         "Fada",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -4432,7 +4432,7 @@
       "name": "ç®å¯è¥¿",
       "types": [
         "Fada",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -4559,7 +4559,7 @@
       "name": "Vulnona",
       "types": [
         "Fogo",
-        "Normal"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -4592,7 +4592,7 @@
       "name": "Feunard",
       "types": [
         "Fogo",
-        "Normal"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -4601,7 +4601,7 @@
       "name": "Ninetales",
       "types": [
         "Fogo",
-        "Normal"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -4626,7 +4626,7 @@
       "name": "ä¹å°¾",
       "types": [
         "Fogo",
-        "Normal"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -6834,7 +6834,7 @@
       "name": "Rasaff",
       "types": [
         "Lutador",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -6888,7 +6888,7 @@
       "name": "Colossinge",
       "types": [
         "Lutador",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -6897,7 +6897,7 @@
       "name": "Primeape",
       "types": [
         "Lutador",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -6943,7 +6943,7 @@
       "name": "ç«æ´ç´",
       "types": [
         "Lutador",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -9087,7 +9087,7 @@
       "name": "Gallopa",
       "types": [
         "Fogo",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -9120,7 +9120,7 @@
       "name": "Galopa",
       "types": [
         "Fogo",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -9129,7 +9129,7 @@
       "name": "Rapidash",
       "types": [
         "Fogo",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -9154,7 +9154,7 @@
       "name": "çç°é©¬",
       "types": [
         "Fogo",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -12630,7 +12630,7 @@
       "name": "Schlurp",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -12705,7 +12705,7 @@
       "name": "Excelangue",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -12714,7 +12714,7 @@
       "name": "Lickitung",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -12781,7 +12781,7 @@
       "name": "å¤§èå¤´",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -13498,7 +13498,7 @@
       "name": "Tangela",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -13629,7 +13629,7 @@
       "name": "Saquedeneu",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -13638,7 +13638,7 @@
       "name": "Tangela",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -13761,7 +13761,7 @@
       "name": "èè¤æª",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -15950,7 +15950,7 @@
       "name": "Evoli",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -15997,7 +15997,7 @@
       "name": "Ãvoli",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -16006,7 +16006,7 @@
       "name": "Eevee",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -16045,7 +16045,7 @@
       "name": "ä¼å¸",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -16054,7 +16054,7 @@
       "name": "Aquana",
       "types": [
         "Água",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16087,7 +16087,7 @@
       "name": "Aquali",
       "types": [
         "Água",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16096,7 +16096,7 @@
       "name": "Vaporeon",
       "types": [
         "Água",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16121,7 +16121,7 @@
       "name": "æ°´ä¼å¸",
       "types": [
         "Água",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16130,7 +16130,7 @@
       "name": "Blitza",
       "types": [
         "Elétrico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16163,7 +16163,7 @@
       "name": "Voltali",
       "types": [
         "Elétrico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16172,7 +16172,7 @@
       "name": "Jolteon",
       "types": [
         "Elétrico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16197,7 +16197,7 @@
       "name": "é·ä¼å¸",
       "types": [
         "Elétrico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -16206,7 +16206,7 @@
       "name": "Flamara",
       "types": [
         "Fogo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -16239,7 +16239,7 @@
       "name": "Pyroli",
       "types": [
         "Fogo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -16248,7 +16248,7 @@
       "name": "Flareon",
       "types": [
         "Fogo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -16273,7 +16273,7 @@
       "name": "ç«ä¼å¸",
       "types": [
         "Fogo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -16977,7 +16977,7 @@
       "name": "Relaxo",
       "types": [
         "Normal",
-        "Fantasma"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -17017,7 +17017,7 @@
       "name": "Ronflex",
       "types": [
         "Normal",
-        "Fantasma"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -17026,7 +17026,7 @@
       "name": "Snorlax",
       "types": [
         "Normal",
-        "Fantasma"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -17058,7 +17058,7 @@
       "name": "å¡æ¯å½",
       "types": [
         "Normal",
-        "Fantasma"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -17751,7 +17751,7 @@
       "name": "Mewtu",
       "types": [
         "Psíquico",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -17776,7 +17776,7 @@
       "name": "Mewtwo",
       "types": [
         "Psíquico",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -17785,7 +17785,7 @@
       "name": "Mewtwo",
       "types": [
         "Psíquico",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -17802,7 +17802,7 @@
       "name": "è¶æ¢¦",
       "types": [
         "Psíquico",
-        "Água"
+        "Normal"
       ],
       "maps": []
     },
@@ -23445,7 +23445,7 @@
       "name": "Griffel",
       "types": [
         "Normal",
-        "Fantasma"
+        "Terra"
       ],
       "maps": []
     },
@@ -23506,7 +23506,7 @@
       "name": "Capumain",
       "types": [
         "Normal",
-        "Fantasma"
+        "Terra"
       ],
       "maps": []
     },
@@ -23515,7 +23515,7 @@
       "name": "Aipom",
       "types": [
         "Normal",
-        "Fantasma"
+        "Terra"
       ],
       "maps": []
     },
@@ -23568,7 +23568,7 @@
       "name": "é¿å°¾æªæ",
       "types": [
         "Normal",
-        "Fantasma"
+        "Terra"
       ],
       "maps": []
     },
@@ -24386,7 +24386,7 @@
       "name": "Psiana",
       "types": [
         "Psíquico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -24433,7 +24433,7 @@
       "name": "Mentali",
       "types": [
         "Psíquico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -24442,7 +24442,7 @@
       "name": "Espeon",
       "types": [
         "Psíquico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -24481,7 +24481,7 @@
       "name": "å¤ªé³ä¼å¸",
       "types": [
         "Psíquico",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -24490,7 +24490,7 @@
       "name": "Nachtara",
       "types": [
         "Sombrio",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -24537,7 +24537,7 @@
       "name": "Noctali",
       "types": [
         "Sombrio",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -24546,7 +24546,7 @@
       "name": "Umbreon",
       "types": [
         "Sombrio",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -24585,7 +24585,7 @@
       "name": "æäº®ä¼å¸",
       "types": [
         "Sombrio",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -28163,7 +28163,7 @@
       "name": "Remoraid",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28224,7 +28224,7 @@
       "name": "RÃ©moraid",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28233,7 +28233,7 @@
       "name": "Remoraid",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28286,7 +28286,7 @@
       "name": "éç®é±¼",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28295,7 +28295,7 @@
       "name": "Octillery",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28335,7 +28335,7 @@
       "name": "Octillery",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28344,7 +28344,7 @@
       "name": "Octillery",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -28376,7 +28376,7 @@
       "name": "ç« é±¼æ¡¶",
       "types": [
         "Água",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -30632,7 +30632,7 @@
       "name": "Suicune",
       "types": [
         "Água",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -30657,7 +30657,7 @@
       "name": "Suicune",
       "types": [
         "Água",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -30666,7 +30666,7 @@
       "name": "Suicune",
       "types": [
         "Água",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -30683,7 +30683,7 @@
       "name": "æ°´å",
       "types": [
         "Água",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -32680,7 +32680,7 @@
       "name": "Zigzachs",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -32727,7 +32727,7 @@
       "name": "Zigzaton",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -32736,7 +32736,7 @@
       "name": "Zigzagoon",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -32775,7 +32775,7 @@
       "name": "èçº¹ç",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -32992,7 +32992,7 @@
       "name": "Schaloko",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33053,7 +33053,7 @@
       "name": "Armulys",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33062,7 +33062,7 @@
       "name": "Silcoon",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33115,7 +33115,7 @@
       "name": "ç²å£³è§",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33259,7 +33259,7 @@
       "name": "Panekon",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33320,7 +33320,7 @@
       "name": "Blindalys",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33329,7 +33329,7 @@
       "name": "Cascoon",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -33382,7 +33382,7 @@
       "name": "ç¾ç²è§",
       "types": [
         "Inseto",
-        "Aço"
+        "Normal"
       ],
       "maps": []
     },
@@ -42060,7 +42060,7 @@
       "name": "Sengo",
       "types": [
         "Normal",
-        "Inseto"
+        "Lutador"
       ],
       "maps": []
     },
@@ -42100,7 +42100,7 @@
       "name": "Mangriff",
       "types": [
         "Normal",
-        "Inseto"
+        "Lutador"
       ],
       "maps": []
     },
@@ -42109,7 +42109,7 @@
       "name": "Zangoose",
       "types": [
         "Normal",
-        "Inseto"
+        "Lutador"
       ],
       "maps": []
     },
@@ -42141,7 +42141,7 @@
       "name": "ç«é¼¬æ©",
       "types": [
         "Normal",
-        "Inseto"
+        "Lutador"
       ],
       "maps": []
     },
@@ -52938,7 +52938,7 @@
       "name": "Kinoso",
       "types": [
         "Planta",
-        "Normal"
+        "Fogo"
       ],
       "maps": []
     },
@@ -52999,7 +52999,7 @@
       "name": "Ceriflor",
       "types": [
         "Planta",
-        "Normal"
+        "Fogo"
       ],
       "maps": []
     },
@@ -53008,7 +53008,7 @@
       "name": "Cherrim",
       "types": [
         "Planta",
-        "Normal"
+        "Fogo"
       ],
       "maps": []
     },
@@ -53061,7 +53061,7 @@
       "name": "æ¨±è±å¿",
       "types": [
         "Planta",
-        "Normal"
+        "Fogo"
       ],
       "maps": []
     },
@@ -53717,7 +53717,7 @@
       "name": "Schlapor",
       "types": [
         "Normal",
-        "Lutador"
+        "Fada"
       ],
       "maps": []
     },
@@ -53757,7 +53757,7 @@
       "name": "Lockpin",
       "types": [
         "Normal",
-        "Lutador"
+        "Fada"
       ],
       "maps": []
     },
@@ -53766,7 +53766,7 @@
       "name": "Lopunny",
       "types": [
         "Normal",
-        "Lutador"
+        "Fada"
       ],
       "maps": []
     },
@@ -53798,7 +53798,7 @@
       "name": "é¿è³å",
       "types": [
         "Normal",
-        "Lutador"
+        "Fada"
       ],
       "maps": []
     },
@@ -54094,7 +54094,7 @@
       "name": "Shnurgarst",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fada"
       ],
       "maps": []
     },
@@ -54148,7 +54148,7 @@
       "name": "Chaffreux",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fada"
       ],
       "maps": []
     },
@@ -54157,7 +54157,7 @@
       "name": "Purugly",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fada"
       ],
       "maps": []
     },
@@ -54203,7 +54203,7 @@
       "name": "ä¸æ½åµ",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fada"
       ],
       "maps": []
     },
@@ -55150,7 +55150,7 @@
       "name": "Mobai",
       "types": [
         "Pedra",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -55344,7 +55344,7 @@
       "name": "ManzaÃ¯",
       "types": [
         "Pedra",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -55353,7 +55353,7 @@
       "name": "Bonsly",
       "types": [
         "Pedra",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -55539,7 +55539,7 @@
       "name": "çææª",
       "types": [
         "Pedra",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -57987,7 +57987,7 @@
       "name": "Venuflibis",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -58041,7 +58041,7 @@
       "name": "Vortente",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -58050,7 +58050,7 @@
       "name": "Carnivine",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -58096,7 +58096,7 @@
       "name": "å°çç¬¼",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -58876,7 +58876,7 @@
       "name": "Schlurplek",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -58909,7 +58909,7 @@
       "name": "Coudlangue",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -58918,7 +58918,7 @@
       "name": "Lickilicky",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -58943,7 +58943,7 @@
       "name": "å¤§èè",
       "types": [
         "Normal",
-        "Psíquico"
+        "Fantasma"
       ],
       "maps": []
     },
@@ -59073,7 +59073,7 @@
       "name": "Tangoloss",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -59106,7 +59106,7 @@
       "name": "Bouldeneu",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -59115,7 +59115,7 @@
       "name": "Tangrowth",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -59140,7 +59140,7 @@
       "name": "å·¨èè¤",
       "types": [
         "Planta",
-        "Veneno"
+        "Normal"
       ],
       "maps": []
     },
@@ -59641,7 +59641,7 @@
       "name": "Folipurba",
       "types": [
         "Planta",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -59681,7 +59681,7 @@
       "name": "Phyllali",
       "types": [
         "Planta",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -59690,7 +59690,7 @@
       "name": "Leafeon",
       "types": [
         "Planta",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -59722,7 +59722,7 @@
       "name": "å¶ä¼å¸",
       "types": [
         "Planta",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -59731,7 +59731,7 @@
       "name": "Glaziola",
       "types": [
         "Gelo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -59771,7 +59771,7 @@
       "name": "Givrali",
       "types": [
         "Gelo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -59780,7 +59780,7 @@
       "name": "Glaceon",
       "types": [
         "Gelo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -59812,7 +59812,7 @@
       "name": "å°ä¼å¸",
       "types": [
         "Gelo",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -60049,7 +60049,7 @@
       "name": "Porygon-Z",
       "types": [
         "Normal",
-        "Sombrio"
+        "Elétrico"
       ],
       "maps": []
     },
@@ -60082,7 +60082,7 @@
       "name": "Porygon-Z",
       "types": [
         "Normal",
-        "Sombrio"
+        "Elétrico"
       ],
       "maps": []
     },
@@ -60091,7 +60091,7 @@
       "name": "Porygon-Z",
       "types": [
         "Normal",
-        "Sombrio"
+        "Elétrico"
       ],
       "maps": []
     },
@@ -60116,7 +60116,7 @@
       "name": "å¤è¾¹å½ä¹å",
       "types": [
         "Normal",
-        "Sombrio"
+        "Elétrico"
       ],
       "maps": []
     },
@@ -60657,7 +60657,7 @@
       "name": "Selfe",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60682,7 +60682,7 @@
       "name": "CrÃ©helf",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60691,7 +60691,7 @@
       "name": "Uxie",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60708,7 +60708,7 @@
       "name": "ç±åå¸",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60717,7 +60717,7 @@
       "name": "Vesprit",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60742,7 +60742,7 @@
       "name": "CrÃ©follet",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60751,7 +60751,7 @@
       "name": "Mesprit",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60768,7 +60768,7 @@
       "name": "è¾å§å©å¤",
       "types": [
         "Psíquico",
-        "Normal"
+        "Aço"
       ],
       "maps": []
     },
@@ -60777,7 +60777,7 @@
       "name": "Tobutz",
       "types": [
         "Psíquico",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -60802,7 +60802,7 @@
       "name": "CrÃ©fadet",
       "types": [
         "Psíquico",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -60811,7 +60811,7 @@
       "name": "Azelf",
       "types": [
         "Psíquico",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -60828,7 +60828,7 @@
       "name": "äºåè¯ºå§",
       "types": [
         "Psíquico",
-        "Normal"
+        "Sombrio"
       ],
       "maps": []
     },
@@ -61149,7 +61149,7 @@
       "name": "Cresselia",
       "types": [
         "Psíquico",
-        "Gelo"
+        "Normal"
       ],
       "maps": []
     },
@@ -61174,7 +61174,7 @@
       "name": "Cresselia",
       "types": [
         "Psíquico",
-        "Gelo"
+        "Normal"
       ],
       "maps": []
     },
@@ -61183,7 +61183,7 @@
       "name": "Cresselia",
       "types": [
         "Psíquico",
-        "Gelo"
+        "Normal"
       ],
       "maps": []
     },
@@ -61200,7 +61200,7 @@
       "name": "åé·è²å©äº",
       "types": [
         "Psíquico",
-        "Gelo"
+        "Normal"
       ],
       "maps": []
     },
@@ -61269,7 +61269,7 @@
       "name": "Manaphy",
       "types": [
         "Água",
-        "Inseto"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -61294,7 +61294,7 @@
       "name": "Manaphy",
       "types": [
         "Água",
-        "Inseto"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -61303,7 +61303,7 @@
       "name": "Manaphy",
       "types": [
         "Água",
-        "Inseto"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -61320,7 +61320,7 @@
       "name": "ççº³é",
       "types": [
         "Água",
-        "Inseto"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -65121,7 +65121,7 @@
       "name": "Kiesling",
       "types": [
         "Pedra",
-        "Normal"
+        "Terra"
       ],
       "maps": []
     },
@@ -65210,7 +65210,7 @@
       "name": "Nodulithe",
       "types": [
         "Pedra",
-        "Normal"
+        "Terra"
       ],
       "maps": []
     },
@@ -65219,7 +65219,7 @@
       "name": "Roggenrola",
       "types": [
         "Pedra",
-        "Normal"
+        "Terra"
       ],
       "maps": []
     },
@@ -65300,7 +65300,7 @@
       "name": "ç³ä¸¸å­",
       "types": [
         "Pedra",
-        "Normal"
+        "Terra"
       ],
       "maps": []
     },
@@ -68614,7 +68614,7 @@
       "name": "Dressella",
       "types": [
         "Planta",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -68682,7 +68682,7 @@
       "name": "Fragilady",
       "types": [
         "Planta",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -68691,7 +68691,7 @@
       "name": "Lilligant",
       "types": [
         "Planta",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -68751,7 +68751,7 @@
       "name": "è£å¿å°å§",
       "types": [
         "Planta",
-        "Fada"
+        "Normal"
       ],
       "maps": []
     },
@@ -69715,7 +69715,7 @@
       "name": "Maracamba",
       "types": [
         "Planta",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -69790,7 +69790,7 @@
       "name": "Maracachi",
       "types": [
         "Planta",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -69799,7 +69799,7 @@
       "name": "Maractus",
       "types": [
         "Planta",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -69866,7 +69866,7 @@
       "name": "æ²éä»äººæ",
       "types": [
         "Planta",
-        "Voador"
+        "Normal"
       ],
       "maps": []
     },
@@ -71986,7 +71986,7 @@
       "name": "Chillabell",
       "types": [
         "Normal",
-        "Planta"
+        "Fada"
       ],
       "maps": []
     },
@@ -72075,7 +72075,7 @@
       "name": "Pashmilla",
       "types": [
         "Normal",
-        "Planta"
+        "Fada"
       ],
       "maps": []
     },
@@ -72084,7 +72084,7 @@
       "name": "Cinccino",
       "types": [
         "Normal",
-        "Planta"
+        "Fada"
       ],
       "maps": []
     },
@@ -72165,7 +72165,7 @@
       "name": "å¥è¯ºæ é¼",
       "types": [
         "Normal",
-        "Planta"
+        "Fada"
       ],
       "maps": []
     },
@@ -85804,7 +85804,7 @@
       "name": "Coiffwaff",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -85865,7 +85865,7 @@
       "name": "Couafarel",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -85874,7 +85874,7 @@
       "name": "Furfrou",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -85927,7 +85927,7 @@
       "name": "å¤ä¸½ç±³äº",
       "types": [
         "Normal",
-        "Fada"
+        "Terra"
       ],
       "maps": []
     },
@@ -88975,7 +88975,7 @@
       "name": "Feelinara",
       "types": [
         "Fada",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -89050,7 +89050,7 @@
       "name": "Nymphali",
       "types": [
         "Fada",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -89059,7 +89059,7 @@
       "name": "Sylveon",
       "types": [
         "Fada",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -89126,7 +89126,7 @@
       "name": "ä»å­ä¼å¸",
       "types": [
         "Fada",
-        "Sombrio"
+        "Normal"
       ],
       "maps": []
     },
@@ -91705,7 +91705,7 @@
       "name": "Xerneas",
       "types": [
         "Fada",
-        "Normal"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -91730,7 +91730,7 @@
       "name": "Xerneas",
       "types": [
         "Fada",
-        "Normal"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -91739,7 +91739,7 @@
       "name": "Xerneas",
       "types": [
         "Fada",
-        "Normal"
+        "Psíquico"
       ],
       "maps": []
     },
@@ -91756,7 +91756,7 @@
       "name": "å²å°å°¼äºæ¯",
       "types": [
         "Fada",
-        "Normal"
+        "Psíquico"
       ],
       "maps": []
     },
